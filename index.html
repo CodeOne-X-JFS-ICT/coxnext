@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="ie=edge" http-equiv="x-ua-compatible" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="CODEONE-X — Sri Lanka's IT Staff Augmentation, Dedicated Teams &amp; Software Development partner. Scale your tech team in 48 hours with PHP, React, Next.js &amp; Node.js engineers." name="description" />
+  <meta content="IT staff augmentation Sri Lanka, dedicated development team Sri Lanka, software development company Colombo, hire developers Sri Lanka, PHP React Next.js Node.js development" name="keywords" />
+  <link rel="canonical" href="https://codeone-x.com/" />
+  <title>CODEONE-X — IT Staff Augmentation, Dedicated Teams &amp; Software Development</title>
+  <link href="assets/images/fav.png" rel="shortcut icon" type="image/x-icon" />
+  <!-- CSS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/css/font-awesome-pro.min.css" rel="stylesheet" />
+  <link href="assets/css/animate.min.css" rel="stylesheet" />
+  <link href="assets/css/bexon-icons.css" rel="stylesheet" />
+  <link href="assets/css/nice-select.css" rel="stylesheet" />
+  <link href="assets/css/swiper.min.css" rel="stylesheet" />
+  <link href="assets/css/venobox.min.css" rel="stylesheet" />
+  <link href="assets/css/odometer-theme-default.css" rel="stylesheet" />
+  <link href="assets/css/meanmenu.css" rel="stylesheet" />
+  <link href="assets/css/main.css?v2" rel="stylesheet" />
+  <link href="assets/css/theme-dark.css?v3" rel="stylesheet" />
+
+  <style>
+    /* ── Page-specific overrides ── */
+
+    /* HERO */
+    .hm-hero {
+      position: relative;
+      min-height: 640px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 170px 0 80px;
+    }
+    .hm-hero .banner-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 0;
+    }
+    .hm-hero .banner-bg video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .16;
+    }
+    .hm-hero .container { position: relative; z-index: 1; }
+
+    .hm-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border: 1px solid rgba(245,161,40,.3);
+      border-radius: 30px;
+      background: rgba(245,161,40,.06);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      color: var(--tj-brand-orange);
+      margin-bottom: 24px;
+    }
+    .hm-hero h1 {
+      font-size: clamp(34px, 5.4vw, 62px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -1px;
+      margin-bottom: 22px;
+      max-width: 760px;
+    }
+    .hm-hero h1 span { color: var(--tj-brand-orange); }
+    .hm-hero .hero-sub {
+      font-size: 16px;
+      color: var(--tj-text-2);
+      max-width: 560px;
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+    .hm-hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 50px; }
+    .hm-outline-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--tj-text-1);
+      text-decoration: none;
+      transition: border-color .25s, color .25s;
+    }
+    .hm-outline-btn:hover { border-color: var(--tj-brand-orange); color: var(--tj-brand-orange); }
+
+    /* STATS ROW */
+    .hm-stats {
+      display: flex;
+      gap: 0;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--tj-color-theme-bg);
+      flex-wrap: wrap;
+      max-width: 720px;
+    }
+    .hm-stat-item {
+      flex: 1;
+      min-width: 140px;
+      padding: 22px 26px;
+      border-right: 1px solid var(--tj-color-border-1);
+      text-align: center;
+    }
+    .hm-stat-item:last-child { border-right: none; }
+    .hm-stat-num {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--tj-brand-orange);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .hm-stat-label { font-size: 11px; color: var(--tj-text-2); font-weight: 500; }
+
+    /* TRUST BAR */
+    .hm-trust-bar {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 10px;
+      padding: 18px 30px;
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+    .hm-trust-label { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--tj-text-2); white-space: nowrap; }
+    .hm-trust-logos { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .hm-logo-pill {
+      padding: 7px 16px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+    }
+    .hm-trust-badges { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+    .hm-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border: 1px solid rgba(245,161,40,.25);
+      border-radius: 6px;
+      background: rgba(245,161,40,.05);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--tj-brand-orange);
+    }
+
+    /* SERVICE CARDS */
+    .hm-service-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      padding: 34px 28px;
+      height: 100%;
+      transition: border-color .25s, transform .25s;
+      position: relative;
+    }
+    .hm-service-card:hover { border-color: var(--tj-brand-orange); transform: translateY(-4px); }
+    .hm-svc-num {
+      position: absolute;
+      top: 24px; right: 28px;
+      font-size: 34px;
+      font-weight: 800;
+      color: rgba(245,161,40,.12);
+      line-height: 1;
+    }
+    .hm-svc-icon { font-size: 32px; color: var(--tj-brand-orange); margin-bottom: 16px; }
+    .hm-svc-title { font-size: 17px; font-weight: 700; margin-bottom: 10px; }
+    .hm-svc-desc { font-size: 13px; color: var(--tj-text-2); line-height: 1.65; margin-bottom: 18px; }
+    .hm-svc-link { font-size: 12px; font-weight: 700; color: var(--tj-brand-orange); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    .hm-svc-link:hover { text-decoration: underline; }
+
+    /* WHY US CARDS */
+    .hm-value-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 10px;
+      padding: 26px 22px;
+      height: 100%;
+      transition: border-color .25s;
+    }
+    .hm-value-card:hover { border-color: var(--tj-brand-orange); }
+    .hm-value-icon { font-size: 24px; margin-bottom: 12px; }
+    .hm-value-title { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
+    .hm-value-text { font-size: 12px; color: var(--tj-text-2); line-height: 1.6; }
+
+    /* PROCESS STEPS */
+    .hm-process-line { position: relative; }
+    .hm-process-line::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(10% + 16px);
+      right: calc(10% + 16px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--tj-brand-orange), transparent);
+    }
+    .hm-step { text-align: center; position: relative; }
+    .hm-step-num {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      border: 2px solid var(--tj-brand-orange);
+      background: var(--tj-color-theme-bg);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px; font-weight: 800;
+      color: var(--tj-brand-orange);
+      margin: 0 auto 18px;
+      position: relative; z-index: 1;
+    }
+    .hm-step-title { font-size: 14px; font-weight: 700; margin-bottom: 8px; }
+    .hm-step-desc { font-size: 12px; color: var(--tj-text-2); line-height: 1.6; }
+
+    /* CASE STUDY CARDS */
+    .hm-case-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      overflow: hidden;
+      height: 100%;
+      transition: border-color .25s, transform .25s;
+    }
+    .hm-case-card:hover { border-color: var(--tj-brand-orange); transform: translateY(-4px); }
+    .hm-case-img { width: 100%; height: 190px; overflow: hidden; }
+    .hm-case-img img { width: 100%; height: 100%; object-fit: cover; }
+    .hm-case-body { padding: 24px; }
+    .hm-case-tag { font-size: 10px; font-weight: 700; color: var(--tj-brand-orange); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 10px; display: inline-block; }
+    .hm-case-title { font-size: 15px; font-weight: 700; line-height: 1.4; margin-bottom: 10px; }
+    .hm-case-desc { font-size: 12px; color: var(--tj-text-2); line-height: 1.6; margin-bottom: 16px; }
+    .hm-case-link { font-size: 12px; font-weight: 700; color: var(--tj-text-1); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+    .hm-case-link:hover { color: var(--tj-brand-orange); }
+
+    /* TESTIMONIALS */
+    .hm-testi-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      padding: 28px;
+      height: 100%;
+    }
+    .hm-testi-stars { color: #fbbf24; font-size: 13px; margin-bottom: 14px; }
+    .hm-testi-text { font-size: 13px; color: var(--tj-text-2); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .hm-testi-author { display: flex; align-items: center; gap: 12px; }
+    .hm-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--tj-brand-orange), #ff6b00);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px; font-weight: 800; color: #fff; flex-shrink: 0;
+    }
+    .hm-author-name { font-size: 13px; font-weight: 700; }
+    .hm-author-role { font-size: 11px; color: var(--tj-text-2); }
+    .hm-author-flag { margin-left: auto; font-size: 20px; }
+
+    /* TECH STACK */
+    .hm-tech-grid { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+    .hm-tech-pill {
+      padding: 8px 18px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+      transition: border-color .2s, color .2s;
+    }
+    .hm-tech-pill:hover, .hm-tech-pill.featured {
+      border-color: var(--tj-brand-orange);
+      color: var(--tj-brand-orange);
+    }
+.cxo-quote-text {
+    text-align: justify;
+    word-break: normal;
+    overflow-wrap: normal;
+}
+    /* CTA BOX */
+    .hm-cta-box {
+      background: linear-gradient(135deg, rgba(245,161,40,.08) 0%, rgba(245,161,40,.02) 100%);
+      border: 1px solid rgba(245,161,40,.25);
+      border-radius: 16px;
+      padding: 64px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hm-cta-box h2 { font-size: clamp(26px, 4vw, 40px); font-weight: 800; margin-bottom: 14px; }
+    .hm-cta-box h2 span { color: var(--tj-brand-orange); }
+    .hm-cta-box p { font-size: 15px; color: var(--tj-text-2); margin-bottom: 36px; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .hm-cta-form { display: flex; gap: 10px; max-width: 500px; margin: 0 auto 16px; flex-wrap: wrap; }
+    .hm-cta-input {
+      flex: 1;
+      min-width: 220px;
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      padding: 13px 18px;
+      color: var(--tj-text-1);
+      font-size: 13px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .hm-cta-input:focus { border-color: var(--tj-brand-orange); }
+    .hm-cta-note { font-size: 11px; color: var(--tj-text-2); }
+
+    .section-gap { padding: 80px 0; }
+
+    @media (max-width: 767px) {
+      .hm-stats { flex-direction: column; }
+      .hm-stat-item { border-right: none; border-bottom: 1px solid var(--tj-color-border-1); }
+      .hm-stat-item:last-child { border-bottom: none; }
+      .hm-trust-bar { flex-direction: column; }
+      .hm-trust-badges { margin-left: 0; }
+      .hm-process-line::before { display: none; }
+      .hm-cta-box { padding: 40px 20px; }
+    }
+  </style>
+
+  <!-- SEO Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "CODEONE-X",
+    "alternateName": "JFS ICT Services (Pvt) Ltd",
+    "url": "https://codeone-x.com",
+    "logo": "https://codeone-x.com/assets/images/cs/codeone-x_logo.png",
+    "foundingDate": "2013",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No 01, Lake Crescent",
+      "addressLocality": "Colombo 02",
+      "addressCountry": "LK"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+94-70-6400-357",
+      "contactType": "sales",
+      "email": "hello@codeone-x.com"
+    },
+    "sameAs": [
+      "https://www.facebook.com/CodeOneXTech/",
+      "https://www.instagram.com/codeonextech/",
+      "https://twitter.com/codeonextech",
+      "https://www.linkedin.com/company/codeonextech"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="body-overlay"></div>
+
+  <!-- Preloader -->
+  <div class="tj-preloader is-loading">
+    <div class="tj-preloader-inner">
+      <div class="tj-preloader-ball-wrap">
+        <div class="tj-preloader-ball-inner-wrap">
+          <div class="tj-preloader-ball-inner">
+            <div class="tj-preloader-ball"></div>
+          </div>
+          <div class="tj-preloader-ball-shadow"></div>
+        </div>
+        <div class="tj-preloader-text" id="tj-weave-anim">Loading...</div>
+      </div>
+    </div>
+    <div class="tj-preloader-overlay"></div>
+  </div>
+
+  <div id="tj-back-to-top"><span id="tj-back-to-top-percentage"></span></div>
+
+  <!-- Offcanvas Menu (Desktop) -->
+  <div class="tj-offcanvas-area d-none d-lg-block">
+    <div class="hamburger_bg"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo">
+            <a class="mobile_logo" href="https://CODEONE-X.com/">
+              <img alt="CODEONE-X" src="https://CODEONE-X.com/wp-content/uploads/2023/05/MicrosoftTeams-image-white-e1684730580326.png" />
+            </a>
+          </div>
+          <div class="hamburger_close">
+            <button class="hamburger_close_btn"><i class="fa-thin fa-times"></i></button>
+          </div>
+        </div>
+        <div class="offcanvas-text">
+          <p class="subheading" style="text-align: justify;">World class tech talents through effective offshore remote team building.</p>
+        </div>
+        <div class="hamburger-search-area">
+          <h5 class="hamburger-title">Search Now!</h5>
+          <div class="hamburger_search">
+            <form action="index.html" method="get">
+              <button type="submit"><i class="tji-search"></i></button>
+              <input autocomplete="off" name="s" placeholder="Search here..." type="search" value="" />
+            </form>
+          </div>
+        </div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="subtitle">Phone</span>
+              <a class="contact-link" href="tel:94706400357">+94 70 6400 357</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Email</span>
+              <a class="contact-link" href="mailto:hello@codeone-x.com">hello@codeone-x.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Location</span>
+              <span class="contact-link">No 01, Lake Crescent, Colombo 02, Sri Lanka.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-3">
+          <ul>
+            <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hamburger Menu (Mobile) -->
+  <div class="hamburger-area d-lg-none">
+    <div class="hamburger_bg"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo">
+            <a class="mobile_logo" href="https://CODEONE-X.com/">
+              <img alt="CODEONE-X" src="https://CODEONE-X.com/wp-content/uploads/2023/05/MicrosoftTeams-image-white-e1684730580326.png" />
+            </a>
+          </div>
+          <div class="hamburger_close">
+            <button class="hamburger_close_btn"><i class="fa-thin fa-times"></i></button>
+          </div>
+        </div>
+        <div class="hamburger-search-area">
+          <h5 class="hamburger-title">Search Now!</h5>
+          <div class="hamburger_search">
+            <form action="index.html" method="get">
+              <button type="submit"><i class="tji-search"></i></button>
+              <input autocomplete="off" name="s" placeholder="Search here..." type="search" value="" />
+            </form>
+          </div>
+        </div>
+        <div class="hamburger_menu">
+          <div class="mobile_menu"></div>
+        </div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="subtitle">Phone</span>
+              <a class="contact-link" href="tel:94706400357">+94 70 6400 357</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Email</span>
+              <a class="contact-link" href="mailto:hello@codeone-x.com">hello@codeone-x.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-3">
+          <ul>
+            <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header-area header-2 header-5 header-absolute section-gap-x">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12">
+          <div class="header-wrapper">
+            <div class="site_logo">
+              <a class="logo" href="https://CODEONE-X.com/"><img alt="CODEONE-X" src="assets/images/cs/codeone-x_logo.png" /></a>
+            </div>
+            <div class="menu-area d-none d-lg-inline-flex align-items-center">
+              <nav id="mobile-menu" class="mainmenu">
+                <ul>
+                  <li class="current-menu-ancestor"><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li class="has-dropdown">
+                    <a href="service.html">Services</a>
+                    <ul class="sub-menu">
+                      <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                      <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                      <li><a href="software-development.html">Software Development</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="portfolio.html">Business Cases</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="header-right-item d-none d-lg-inline-flex">
+              <div class="menu_bar menu_offcanvas d-none d-lg-inline-flex"><span></span><span></span><span></span></div>
+            </div>
+            <div class="menu_bar mobile_menu_bar d-lg-none"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Header -->
+  <header class="header-area header-2 header-duplicate header-sticky section-gap-x">
+    <div class="">
+      <div class="row">
+        <div class="col-12">
+          <div class="header-wrapper">
+            <div class="site_logo">
+              <a class="logo" href="https://CODEONE-X.com/"><img alt="CODEONE-X" src="assets/images/cs/codeone-x_logo.png" /></a>
+            </div>
+            <div class="menu-area d-none d-lg-inline-flex align-items-center">
+              <nav class="mainmenu">
+                <ul>
+                  <li class="current-menu-ancestor"><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li class="has-dropdown">
+                    <a href="service.html">Services</a>
+                    <ul class="sub-menu">
+                      <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                      <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                      <li><a href="software-development.html">Software Development</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="portfolio.html">Business Cases</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="header-right-item d-none d-lg-inline-flex">
+              <div class="menu_bar menu_offcanvas d-none d-lg-inline-flex"><span></span><span></span><span></span></div>
+            </div>
+            <div class="menu_bar mobile_menu_bar d-lg-none"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main class="site-main" id="primary">
+
+        <!-- ══════════════════════════════════
+             SECTION 1: HERO
+        ══════════════════════════════════ -->
+        <section class="hm-hero section-gap-x">
+          <div class="banner-bg">
+            <video autoplay muted loop playsinline>
+              <source src="assets/video/ai4.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+          <div class="container">
+            <div class="row">
+              <div class="col-lg-9">
+                <div class="hm-hero-badge wow fadeInUp" data-wow-delay=".2s">
+                  <i class="fa-solid fa-shield-check"></i>
+                  ISO/IEC 27001:2022 Certified &nbsp;·&nbsp; Sri Lanka's Talent Powerhouse Since 2013
+                </div>
+
+                <h1 class="text-anim wow fadeInUp" data-wow-delay=".3s">
+                  Scale Your Tech Team with <span>CODEONE-X.</span>
+                </h1>
+
+                <p class="hero-sub wow fadeInUp" style="text-align: justify;" data-wow-delay=".4s">
+                  World-class tech talent through effective offshore remote team building. IT staff augmentation, dedicated teams, and software development — built with PHP, React, Next.js &amp; Node.js, delivered from Colombo.
+                </p>
+
+                <div class="hm-hero-ctas wow fadeInUp" data-wow-delay=".5s">
+                  <a class="tj-primary-btn" href="contact.html">
+                    <span class="btn-text"><span>Let's Talk</span></span>
+                    <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                  </a>
+                  <a class="hm-outline-btn" href="#choose">
+                    <i class="tji-play-circle"></i> Explore Our Services
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="row wow fadeInUp" data-wow-delay=".6s">
+              <div class="col-12">
+                <div class="hm-stats">
+                  <div class="hm-stat-item">
+                    <div class="hm-stat-num odometer" data-count="48">0</div>
+                    <div class="hm-stat-label">Hrs Avg. Onboarding</div>
+                  </div>
+                  <div class="hm-stat-item">
+                    <div class="hm-stat-num odometer" data-count="60">0</div>
+                    <div class="hm-stat-label">% Cost Saving</div>
+                  </div>
+                  <div class="hm-stat-item">
+                    <div class="hm-stat-num odometer" data-count="98">0</div>
+                    <div class="hm-stat-label">% Client Retention</div>
+                  </div>
+                  <div class="hm-stat-item">
+                    <div class="hm-stat-num odometer" data-count="50">0</div>
+                    <div class="hm-stat-label">+ Teams Scaled</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="row wow fadeInUp" data-wow-delay=".7s">
+              <div class="col-12">
+                <div class="hm-trust-bar">
+                  <div class="hm-trust-label">Trusted by</div>
+                  <div class="hm-trust-logos">
+                    <div class="hm-logo-pill">Acme Corp 🇺🇸</div>
+                    <div class="hm-logo-pill">TechStart UK 🇬🇧</div>
+                    <div class="hm-logo-pill">FinFlow AU 🇦🇺</div>
+                    <div class="hm-logo-pill">+ 46 more</div>
+                  </div>
+                  <div class="hm-trust-badges">
+                    <div class="hm-badge"><i class="fa-solid fa-star"></i> Clutch 4.9</div>
+                    <div class="hm-badge"><i class="fa-solid fa-trophy"></i> NCE Export Award</div>
+                    <div class="hm-badge"><i class="fa-solid fa-shield-check"></i> ISO 27001</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 2: SERVICES OVERVIEW
+        ══════════════════════════════════ -->
+        <section id="choose" class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Choose the Best</span>
+                <h2 class="sec-title text-anim">Empowering Business with <span>Expertise.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:560px;margin:12px auto 0;">Three core service pillars, one Colombo-based engineering team you can rely on.</p>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="hm-service-card">
+                  <div class="hm-svc-num">01</div>
+                  <div class="hm-svc-icon"><i class="tji-innovative"></i></div>
+                  <h4 class="hm-svc-title">IT Staff Augmentation</h4>
+                  <p class="hm-svc-desc" style="text-align: justify;">Add qualified developers to your team — on-site or remote — and scale your operations in as little as 48 hours, at up to 60% less than onshore rates.</p>
+                  <a class="hm-svc-link" href="it-staff-augmentation.html">Explore More <i class="tji-arrow-right"></i></a>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="hm-service-card">
+                  <div class="hm-svc-num">02</div>
+                  <div class="hm-svc-icon"><i class="tji-plus"></i></div>
+                  <h4 class="hm-svc-title">Software Development</h4>
+                  <p class="hm-svc-desc" style="text-align: justify;">Custom software built with PHP, React, Next.js, Node.js and MySQL — hosted on DigitalOcean VPS with cPanel — designed around secure data handling and compliance.</p>
+                  <a class="hm-svc-link" href="software-development.html">Explore More <i class="tji-arrow-right"></i></a>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="hm-service-card">
+                  <div class="hm-svc-num">03</div>
+                  <div class="hm-svc-icon"><i class="tji-team"></i></div>
+                  <h4 class="hm-svc-title">Dedicated Teams</h4>
+                  <p class="hm-svc-desc" style="text-align: justify;">A complete, managed engineering pod working exclusively on your product — like subcontracting your project to CODEONE-X, with bench staff ready to step in.</p>
+                  <a class="hm-svc-link" href="dedicated-teams.html">Explore More <i class="tji-arrow-right"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 3: WHY CODEONE-X
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Why CODEONE-X</span>
+                <h2 class="sec-title text-anim">Worldwide Delivery, <span>Sri Lankan Roots.</span></h2>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="hm-value-card">
+                  <div class="hm-value-icon">🌍</div>
+                  <div class="hm-value-title">Global Reach</div>
+                  <div class="hm-value-text" style="text-align: justify;">Serving clients across the US, UK, Australia, Canada &amp; Germany from our Colombo HQ.</div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="hm-value-card">
+                  <div class="hm-value-icon">🛡️</div>
+                  <div class="hm-value-title">ISO 27001 Certified</div>
+                  <div class="hm-value-text" style="text-align: justify;">Independently audited information security so your data and IP stay protected.</div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="hm-value-card">
+                  <div class="hm-value-icon">🏆</div>
+                  <div class="hm-value-title">Award-Winning</div>
+                  <div class="hm-value-text" style="text-align: justify;">Silver Award winner, NCE Export Awards 2022, National Chamber of Exporters.</div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                <div class="hm-value-card">
+                  <div class="hm-value-icon">⚡</div>
+                  <div class="hm-value-title">Fast Onboarding</div>
+                  <div class="hm-value-text" style="text-align: justify;">Matched, interviewed and onboarded engineers in as little as 48 hours.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 4: PROCESS
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Our Process</span>
+                <h2 class="sec-title text-anim">Seamless Process, <span>Great Results.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:500px;margin:12px auto 0;">A simple, repeatable engagement model from first call to delivery.</p>
+              </div>
+            </div>
+            <div class="row hm-process-line row-gap-4">
+              <div class="col-lg-4 wow fadeInUp" data-wow-delay=".2s">
+                <div class="hm-step">
+                  <div class="hm-step-num">01</div>
+                  <div class="hm-step-title">Discovery &amp; Planning</div>
+                  <div class="hm-step-desc">We start by understanding your business needs, objectives and challenges in detail.</div>
+                </div>
+              </div>
+              <div class="col-lg-4 wow fadeInUp" data-wow-delay=".3s">
+                <div class="hm-step">
+                  <div class="hm-step-num">02</div>
+                  <div class="hm-step-title">Execution &amp; Delivery</div>
+                  <div class="hm-step-desc">Matched talent or a dedicated team starts work fast, with full visibility into progress.</div>
+                </div>
+              </div>
+              <div class="col-lg-4 wow fadeInUp" data-wow-delay=".4s">
+                <div class="hm-step">
+                  <div class="hm-step-num">03</div>
+                  <div class="hm-step-title">Review &amp; Support</div>
+                  <div class="hm-step-desc">Ongoing reviews, support and flexibility to scale up or down as your needs change.</div>
+                </div>
+              </div>
+            </div>
+            <div class="row mt-5 wow fadeInUp" data-wow-delay=".5s">
+              <div class="col-12 text-center">
+                <a class="tj-primary-btn" href="contact.html">
+                  <span class="btn-text"><span>Explore More</span></span>
+                  <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 5: BUSINESS CASES
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Business Cases</span>
+                <h2 class="sec-title text-anim">Explore How We've Helped <span>Clients Solve Complex Problems.</span></h2>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="hm-case-card">
+                  <div class="hm-case-img"><img alt="Case Study: Mitigating Risk through Cross-Project Deployment" src="assets/images/cs/1.jpg" /></div>
+                  <div class="hm-case-body">
+                    <span class="hm-case-tag">Business Case</span>
+                    <h3 class="hm-case-title">Mitigating Risk through Cross-Project Deployment</h3>
+                    <p class="hm-case-desc" style="text-align: justify;">How CODEONE-X solved candidate retention, unexpected role closures, and contractor stand-down management for an IT staff augmentation client.</p>
+                    <a class="hm-case-link" href="portfolio.html">Read More <i class="tji-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="hm-case-card">
+                  <div class="hm-case-img"><img alt="How CODEONE-X Became an MNC's Top Augmentation Partner in Education" src="assets/images/cs/7.jpg" /></div>
+                  <div class="hm-case-body">
+                    <span class="hm-case-tag">Business Case</span>
+                    <h3 class="hm-case-title">Top Augmentation Partner in the Education Domain</h3>
+                    <p class="hm-case-desc" style="text-align: justify;">An MNC's regional hub approached CODEONE-X in 2018 after years with other providers — here's how we became their long-term partner.</p>
+                    <a class="hm-case-link" href="portfolio.html">Read More <i class="tji-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="hm-case-card">
+                  <div class="hm-case-img"><img alt="Revolutionizing Job Searches: JobFactory.lk &amp; CODEONE-X" src="assets/images/cs/3.jpg" /></div>
+                  <div class="hm-case-body">
+                    <span class="hm-case-tag">Business Case</span>
+                    <h3 class="hm-case-title">Revolutionizing Job Searches with JobFactory.lk</h3>
+                    <p class="hm-case-desc" style="text-align: justify;">We built an innovative web application with an advanced applicant tracking system, streamlining job searching for Sri Lankans.</p>
+                    <a class="hm-case-link" href="portfolio.html">Read More <i class="tji-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row mt-5 wow fadeInUp" data-wow-delay=".5s">
+              <div class="col-12 text-center">
+                <a class="tj-primary-btn" href="portfolio.html">
+                  <span class="btn-text"><span>Explore More</span></span>
+                  <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 6: TESTIMONIALS
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Client Results</span>
+                <h2 class="sec-title text-anim">What Our <span>Clients Say.</span></h2>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="hm-testi-card">
+                  <div class="hm-testi-stars">★★★★★</div>
+                  <p class="hm-testi-text" style="text-align: justify;">"We needed 2 senior React devs in 2 weeks. CODEONE-X delivered in 4 days. They've been with us 8 months — couldn't imagine the team without them."</p>
+                  <div class="hm-testi-author">
+                    <div class="hm-avatar">JM</div>
+                    <div>
+                      <div class="hm-author-name">James Mitchell</div>
+                      <div class="hm-author-role">CTO, Acme SaaS — San Francisco</div>
+                    </div>
+                    <div class="hm-author-flag">🇺🇸</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="hm-testi-card">
+                  <div class="hm-testi-stars">★★★★★</div>
+                  <p class="hm-testi-text" style="text-align: justify;">"Quality surprised me. Honest communication, clean code, and they genuinely care about the product. Not just bodies filling seats."</p>
+                  <div class="hm-testi-author">
+                    <div class="hm-avatar">SR</div>
+                    <div>
+                      <div class="hm-author-name">Sarah Reynolds</div>
+                      <div class="hm-author-role">VP Engineering, FinFlow — London</div>
+                    </div>
+                    <div class="hm-author-flag">🇬🇧</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="hm-testi-card">
+                  <div class="hm-testi-stars">★★★★★</div>
+                  <p class="hm-testi-text" style="text-align: justify;">"As a Colombo-based startup, finding a local team that understood our stack and could move fast was a relief. Highly recommend CODEONE-X."</p>
+                  <div class="hm-testi-author">
+                    <div class="hm-avatar">NP</div>
+                    <div>
+                      <div class="hm-author-name">Nadeesha Perera</div>
+                      <div class="hm-author-role">Founder, LankaPay Tech — Colombo</div>
+                    </div>
+                    <div class="hm-author-flag">🇱🇰</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 7: TECH STACK
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Technologies</span>
+                <h2 class="sec-title text-anim">The Stack We <span>Build With.</span></h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12 wow fadeInUp" data-wow-delay=".3s">
+                <div class="hm-tech-grid">
+                  <span class="hm-tech-pill featured">🐘 PHP</span>
+                  <span class="hm-tech-pill featured">⚛ React</span>
+                  <span class="hm-tech-pill featured">▲ Next.js</span>
+                  <span class="hm-tech-pill featured">🟢 Node.js</span>
+                  <span class="hm-tech-pill featured">🗄 MySQL</span>
+                  <span class="hm-tech-pill featured">🌊 DigitalOcean VPS</span>
+                  <span class="hm-tech-pill featured">⚙ cPanel</span>
+                  <span class="hm-tech-pill">Laravel</span>
+                  <span class="hm-tech-pill">Express.js</span>
+                  <span class="hm-tech-pill">WordPress</span>
+                  <span class="hm-tech-pill">TypeScript</span>
+                  <span class="hm-tech-pill">REST APIs</span>
+                  <span class="hm-tech-pill">Tailwind CSS</span>
+                  <span class="hm-tech-pill">Docker</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 8: FINAL CTA
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 wow fadeInUp" data-wow-delay=".2s">
+                <div class="hm-cta-box">
+                  <span class="sub-title" style="display:inline-flex;margin-bottom:16px;"><i class="tji-box"></i>Get Started Today</span>
+                  <h2>Ready to Scale Your <span>Tech Team?</span></h2>
+                  <p>Tell us what you need — get 3 matched developer profiles or a dedicated team proposal within 24 hours.</p>
+                  <div class="hm-cta-form">
+                    <input class="hm-cta-input" type="email" placeholder="Your work email address" />
+                    <a class="tj-primary-btn" href="contact.html">
+                      <span class="btn-text"><span>Let's Talk →</span></span>
+                    </a>
+                  </div>
+                  <p class="hm-cta-note">🔒 No spam · No credit card required · NDA available on request</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- CXO Quote -->
+      <section class="cxo-quote section-gap-x">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-xl-10">
+              <div class="cxo-quote-inner">
+                <p class="cxo-quote-text-justify" style="text-align: justify;">"At CodeOne-X, we broaden our recruitment scope to include countries like Nepal, the Philippines, Jamaica, and Australia tapping into a diverse talent pool for a truly global perspective. Our team have extensive expertise in all of the leading platforms, frameworks, and programming languages. We are proud of our team's English proficiency, ensuring seamless communication with clients. Operating in different time zones, we effortlessly align with client schedules — with fast hiring, top talent, significant cost advantages, and comprehensive onboarding support."</p>
+                <div class="cxo-quote-author">
+                  <div class="name">Madhushan Raigamage</div>
+                  <div class="role">CXO, CodeOne-X</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="tj-footer-section footer-2 h5-footer section-gap-x">
+        <div class="footer-top">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="footer-subscribe h5-footer-subscribe wow fadeInUp" data-wow-delay=".3s">
+                  <h2 class="title text-anim">Subscribe to Our Newsletter.</h2>
+                  <div class="subscribe-form">
+                    <form action="#">
+                      <input name="email" placeholder="Enter email" type="email" />
+                      <button class="tj-primary-btn d-none d-sm-flex" type="submit">
+                        <span class="btn-text"><span>Subscribe Now</span></span>
+                        <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                      </button>
+                      <label for="agree"><input id="agree" type="checkbox" />Agree to our <a href="#">Terms &amp; Condition?</a></label>
+                      <button class="tj-primary-btn d-flex d-sm-none" type="submit">
+                        <span class="btn-text"><span>Subscribe Now</span></span>
+                        <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-main-area">
+          <div class="container">
+            <div class="row justify-content-between">
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-1 wow fadeInUp" data-wow-delay=".1s">
+                  <div class="footer-logo">
+                    <a href="https://codeone-x.com/"><img alt="CodeOne-X" src="assets/images/cs/codeone-x_logo.png" /></a>
+                  </div>
+                  <div class="footer-text">
+                    <p>World class tech talents through effective offshore remote team building.</p>
+                  </div>
+                  <div class="iso-footer-badge" style="display:flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08);border-radius:6px;margin-top:16px;">
+                    <span style="color:var(--tj-brand-orange);font-size:14px;"><i class="fa-solid fa-shield-check"></i></span>
+                    <span style="color:#fff;font-size:11px;font-weight:500;letter-spacing:.5px;">ISO 27001 SECURE</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-2 widget-nav-menu wow fadeInUp" data-wow-delay=".3s">
+                  <h5 class="title">Services</h5>
+                  <ul>
+                    <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                    <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                    <li><a href="software-development.html">Software Development</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-3 widget-nav-menu wow fadeInUp" data-wow-delay=".5s">
+                  <h5 class="title">Resources</h5>
+                  <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Business Cases</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget widget-contact wow fadeInUp" data-wow-delay=".7s">
+                  <h5 class="title">Our Office</h5>
+                  <div class="footer-contact-info">
+                    <div class="contact-item"><span>No 01, Lake Crescent, Colombo 02, Sri Lanka.</span></div>
+                    <div class="contact-item">
+                      <a href="tel:94112746010"> +94 11 274 6010</a>
+                      <a href="tel:94703256356"> +94 70 325 6356</a>
+                      <a href="mailto:hello@codeone-x.com"> hello@codeone-x.com</a>
+                    </div>
+                    <div class="contact-item"><span><i class="tji-clock"></i> Mon-Fri 10am-10pm</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tj-copyright-area-2 h5-footer-copyright">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="copyright-content-area">
+                  <div class="copyright-text"><p>© 2025 <a href="https://codeone-x.com/" target="_blank">CodeOne-X</a> All right reserved</p></div>
+                  <div class="social-links style-3">
+                    <ul>
+                      <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                      <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                      <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                      <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                  </div>
+                  <div class="copyright-menu">
+                    <ul>
+                      <li><a href="contact.html">Privacy Policy</a></li>
+                      <li><a href="contact.html">Terms &amp; Condition</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-shape-1"><img alt="" src="assets/images/shape/pattern-2.svg" /></div>
+        <div class="bg-shape-2"><img alt="" src="assets/images/shape/pattern-3.svg" /></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/ScrollSmoother.js"></script>
+  <script src="assets/js/gsap-scroll-to-plugin.min.js"></script>
+  <script src="assets/js/gsap-scroll-trigger.min.js"></script>
+  <script src="assets/js/gsap-split-text.min.js"></script>
+  <script src="assets/js/jquery.nice-select.min.js"></script>
+  <script src="assets/js/swiper.min.js"></script>
+  <script src="assets/js/odometer.min.js"></script>
+  <script src="assets/js/venobox.min.js"></script>
+  <script src="assets/js/appear.min.js"></script>
+  <script src="assets/js/wow.min.js"></script>
+  <script src="assets/js/meanmenu.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

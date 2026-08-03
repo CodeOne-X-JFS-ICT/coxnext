@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="ie=edge" http-equiv="x-ua-compatible" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="Software Development Company in Sri Lanka — CODEONE-X. Custom software with PHP, React, Next.js &amp; Node.js on MySQL, hosted on DigitalOcean VPS &amp; cPanel. Data processing &amp; Data Controller-compliant systems built by Colombo's top engineering team." name="description" />
+  <meta content="software development company Sri Lanka, software development Colombo, PHP development Sri Lanka, React Next.js development Sri Lanka, Node.js development Sri Lanka, MySQL database development, DigitalOcean VPS hosting Sri Lanka, cPanel hosting Sri Lanka, data processing company Sri Lanka, data controller services, GDPR compliant software Sri Lanka" name="keywords" />
+  <link rel="canonical" href="https://codeone-x.com/software-development.html" />
+  <title>Software Development Company in Sri Lanka | PHP, React, Next.js &amp; Node.js – CODEONE-X</title>
+  <link href="assets/images/fav.png" rel="shortcut icon" type="image/x-icon" />
+  <!-- CSS -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/css/font-awesome-pro.min.css" rel="stylesheet" />
+  <link href="assets/css/animate.min.css" rel="stylesheet" />
+  <link href="assets/css/bexon-icons.css" rel="stylesheet" />
+  <link href="assets/css/nice-select.css" rel="stylesheet" />
+  <link href="assets/css/swiper.min.css" rel="stylesheet" />
+  <link href="assets/css/venobox.min.css" rel="stylesheet" />
+  <link href="assets/css/odometer-theme-default.css" rel="stylesheet" />
+  <link href="assets/css/meanmenu.css" rel="stylesheet" />
+  <link href="assets/css/main.css?v2" rel="stylesheet" />
+  <link href="assets/css/theme-dark.css?v3" rel="stylesheet" />
+
+  <style>
+    /* ── Page-specific overrides ── */
+
+    /* HERO */
+    .sa-hero {
+      position: relative;
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding: 160px 0 80px;
+    }
+    .sa-hero .hero-bg-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: .18;
+      z-index: 0;
+    }
+    .sa-hero .container { position: relative; z-index: 1; }
+
+    .sa-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border: 1px solid rgba(245,161,40,.3);
+      border-radius: 30px;
+      background: rgba(245,161,40,.06);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      color: var(--tj-brand-orange);
+      margin-bottom: 24px;
+    }
+    .sa-hero h1 {
+      font-size: clamp(32px, 5vw, 58px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+    .sa-hero h1 span { color: var(--tj-brand-orange); }
+    .sa-hero .hero-sub {
+      font-size: 16px;
+      color: var(--tj-text-2);
+      max-width: 540px;
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+    .sa-hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+    .tj-outline-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--tj-text-1);
+      text-decoration: none;
+      transition: border-color .25s, color .25s;
+    }
+    .tj-outline-btn:hover { border-color: var(--tj-brand-orange); color: var(--tj-brand-orange); }
+
+    /* STATS ROW */
+    .sa-stats {
+      display: flex;
+      gap: 0;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      overflow: hidden;
+      background: var(--tj-color-theme-bg);
+      flex-wrap: wrap;
+    }
+    .sa-stat-item {
+      flex: 1;
+      min-width: 140px;
+      padding: 24px 28px;
+      border-right: 1px solid var(--tj-color-border-1);
+      text-align: center;
+    }
+    .sa-stat-item:last-child { border-right: none; }
+    .sa-stat-num {
+      font-size: 36px;
+      font-weight: 800;
+      color: var(--tj-brand-orange);
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .sa-stat-label { font-size: 12px; color: var(--tj-text-2); font-weight: 500; }
+
+    /* TRUST BAR */
+    .sa-trust-bar {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 10px;
+      padding: 20px 32px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .sa-trust-label { font-size: 10px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--tj-text-2); white-space: nowrap; }
+    .sa-trust-logos { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+    .sa-logo-pill {
+      padding: 7px 16px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+    }
+    .sa-trust-badges { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+    .sa-badge {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border: 1px solid rgba(245,161,40,.25);
+      border-radius: 6px;
+      background: rgba(245,161,40,.05);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--tj-brand-orange);
+    }
+
+    /* PAIN CARDS */
+    .sa-pain-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 10px;
+      padding: 28px 24px;
+      height: 100%;
+      transition: border-color .25s;
+    }
+    .sa-pain-card:hover { border-color: var(--tj-brand-orange); }
+    .sa-pain-icon { font-size: 28px; margin-bottom: 14px; }
+    .sa-pain-title { font-size: 15px; font-weight: 700; color: var(--tj-brand-orange); margin-bottom: 8px; }
+    .sa-pain-text { font-size: 13px; color: var(--tj-text-2); line-height: 1.6; margin-bottom: 12px; }
+    .sa-pain-fix { font-size: 12px; font-weight: 600; color: var(--tj-text-1); }
+    .sa-pain-fix i { color: var(--tj-brand-orange); margin-right: 5px; }
+
+    /* SERVICE CARDS */
+    .sa-service-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      padding: 32px 28px;
+      height: 100%;
+      transition: border-color .25s, transform .25s;
+    }
+    .sa-service-card:hover { border-color: var(--tj-brand-orange); transform: translateY(-4px); }
+    .sa-svc-icon { font-size: 32px; color: var(--tj-brand-orange); margin-bottom: 16px; }
+    .sa-svc-title { font-size: 16px; font-weight: 700; margin-bottom: 10px; }
+    .sa-svc-desc { font-size: 13px; color: var(--tj-text-2); line-height: 1.6; margin-bottom: 16px; }
+    .sa-role-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .sa-role-tag {
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 4px;
+      border: 1px solid var(--tj-color-border-1);
+      color: var(--tj-text-2);
+    }
+
+    /* PROCESS STEPS */
+    .sa-process-line {
+      position: relative;
+    }
+    .sa-process-line::before {
+      content: '';
+      position: absolute;
+      top: 32px;
+      left: calc(10% + 16px);
+      right: calc(10% + 16px);
+      height: 1px;
+      background: linear-gradient(90deg, var(--tj-brand-orange), transparent);
+    }
+    .sa-step { text-align: center; position: relative; }
+    .sa-step-num {
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      border: 2px solid var(--tj-brand-orange);
+      background: var(--tj-color-theme-bg);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px; font-weight: 800;
+      color: var(--tj-brand-orange);
+      margin: 0 auto 18px;
+      position: relative; z-index: 1;
+    }
+    .sa-step-time {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--tj-brand-orange);
+      border: 1px solid rgba(245,161,40,.3);
+      border-radius: 20px;
+      padding: 2px 10px;
+      margin-bottom: 8px;
+    }
+    .sa-step-title { font-size: 13px; font-weight: 700; margin-bottom: 6px; }
+    .sa-step-desc { font-size: 12px; color: var(--tj-text-2); line-height: 1.5; }
+
+    /* TESTIMONIALS */
+    .sa-testi-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      padding: 28px;
+      height: 100%;
+    }
+    .sa-testi-stars { color: #fbbf24; font-size: 13px; margin-bottom: 14px; }
+    .sa-testi-text { font-size: 13px; color: var(--tj-text-2); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+    .sa-testi-author { display: flex; align-items: center; gap: 12px; }
+    .sa-avatar {
+      width: 42px; height: 42px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--tj-brand-orange), #ff6b00);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 14px; font-weight: 800; color: #fff; flex-shrink: 0;
+    }
+    .sa-author-name { font-size: 13px; font-weight: 700; }
+    .sa-author-role { font-size: 11px; color: var(--tj-text-2); }
+    .sa-author-flag { margin-left: auto; font-size: 20px; }
+
+    /* TECH STACK */
+    .sa-tech-grid { display: flex; flex-wrap: wrap; gap: 10px; }
+    .sa-tech-pill {
+      padding: 8px 18px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+      transition: border-color .2s, color .2s;
+    }
+    .sa-tech-pill:hover, .sa-tech-pill.featured {
+      border-color: var(--tj-brand-orange);
+      color: var(--tj-brand-orange);
+    }
+
+    /* PRICING */
+    .sa-price-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      padding: 32px 28px;
+      height: 100%;
+      position: relative;
+      transition: border-color .25s;
+    }
+    .sa-price-card:hover { border-color: var(--tj-brand-orange); }
+    .sa-price-card.featured { border-color: var(--tj-brand-orange); }
+    .sa-popular-tag {
+      position: absolute;
+      top: -13px; left: 50%;
+      transform: translateX(-50%);
+      background: var(--tj-brand-orange);
+      color: #000;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 16px;
+      border-radius: 20px;
+      letter-spacing: .5px;
+      white-space: nowrap;
+    }
+    .sa-price-tier { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--tj-text-2); margin-bottom: 8px; }
+    .sa-price-val { font-size: 40px; font-weight: 800; color: var(--tj-brand-orange); line-height: 1; margin-bottom: 4px; }
+    .sa-price-unit { font-size: 12px; color: var(--tj-text-2); margin-bottom: 24px; }
+    .sa-price-list { list-style: none; padding: 0; margin: 0 0 28px; }
+    .sa-price-list li {
+      font-size: 13px;
+      color: var(--tj-text-2);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--tj-color-border-1);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .sa-price-list li i { color: var(--tj-brand-orange); font-size: 11px; }
+
+    /* FAQ */
+    .sa-faq-item {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 10px;
+      padding: 20px 24px;
+      margin-bottom: 10px;
+      cursor: pointer;
+      transition: border-color .2s;
+    }
+    .sa-faq-item:hover { border-color: var(--tj-brand-orange); }
+    .sa-faq-q {
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 0;
+    }
+    .sa-faq-q .faq-toggle { color: var(--tj-brand-orange); font-size: 18px; flex-shrink: 0; }
+    .sa-faq-a { font-size: 13px; color: var(--tj-text-2); line-height: 1.6; margin-top: 12px; display: none; }
+    .sa-faq-item.open .sa-faq-a { display: block; }
+    .sa-faq-item.open .faq-toggle { transform: rotate(45deg); }
+    .faq-toggle { transition: transform .25s; display: inline-block; }
+
+    /* CTA BOX */
+    .sa-cta-box {
+      background: linear-gradient(135deg, rgba(245,161,40,.08) 0%, rgba(245,161,40,.02) 100%);
+      border: 1px solid rgba(245,161,40,.25);
+      border-radius: 16px;
+      padding: 64px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .sa-cta-box h2 { font-size: clamp(26px, 4vw, 40px); font-weight: 800; margin-bottom: 14px; }
+    .sa-cta-box h2 span { color: var(--tj-brand-orange); }
+    .sa-cta-box p { font-size: 15px; color: var(--tj-text-2); margin-bottom: 36px; }
+    .sa-cta-form { display: flex; gap: 10px; max-width: 500px; margin: 0 auto 16px; flex-wrap: wrap; }
+    .sa-cta-input {
+      flex: 1;
+      min-width: 220px;
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 6px;
+      padding: 13px 18px;
+      color: var(--tj-text-1);
+      font-size: 13px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .sa-cta-input:focus { border-color: var(--tj-brand-orange); }
+    .sa-cta-note { font-size: 11px; color: var(--tj-text-2); }
+
+    /* PAGE BANNER (breadcrumb) */
+    .sa-page-banner {
+      padding: 140px 0 60px;
+      position: relative;
+      overflow: hidden;
+    }
+    .sa-page-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 60% 50%, rgba(245,161,40,.07) 0%, transparent 65%);
+    }
+    .breadcrumb-wrap { position: relative; z-index: 1; }
+    .sa-breadcrumb { display: flex; gap: 8px; font-size: 12px; color: var(--tj-text-2); margin-bottom: 14px; align-items: center; }
+    .sa-breadcrumb a { color: var(--tj-text-2); text-decoration: none; }
+    .sa-breadcrumb a:hover { color: var(--tj-brand-orange); }
+    .sa-breadcrumb span { color: var(--tj-brand-orange); }
+
+    /* SECTION HELPERS */
+    .section-gap { padding: 80px 0; }
+    .section-gap-sm { padding: 60px 0; }
+    .orange-line {
+      width: 40px; height: 3px;
+      background: var(--tj-brand-orange);
+      border-radius: 2px;
+      margin: 0 auto 16px;
+    }
+    .vs-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    .vs-table th {
+      background: rgba(245,161,40,.08);
+      padding: 12px 16px;
+      font-weight: 700;
+      border: 1px solid var(--tj-color-border-1);
+      text-align: left;
+    }
+    .vs-table td {
+      padding: 11px 16px;
+      border: 1px solid var(--tj-color-border-1);
+      color: var(--tj-text-2);
+    }
+    .vs-table td.yes { color: var(--tj-brand-orange); font-weight: 700; }
+    .vs-table tr:hover td { background: rgba(245,161,40,.03); }
+
+    /* DATA FLOW DIAGRAM */
+    .sa-flow {
+      display: flex;
+      align-items: stretch;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .sa-flow-node {
+      flex: 1;
+      min-width: 150px;
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 10px;
+      padding: 18px;
+      text-align: center;
+    }
+    .sa-flow-node .icon { font-size: 22px; color: var(--tj-brand-orange); margin-bottom: 8px; }
+    .sa-flow-node .label { font-size: 12px; font-weight: 700; margin-bottom: 4px; }
+    .sa-flow-node .sub { font-size: 11px; color: var(--tj-text-2); }
+    .sa-flow-arrow { display: flex; align-items: center; justify-content: center; font-size: 18px; color: var(--tj-brand-orange); min-width: 24px; }
+
+    @media (max-width: 767px) {
+      .sa-stats { flex-direction: column; }
+      .sa-stat-item { border-right: none; border-bottom: 1px solid var(--tj-color-border-1); }
+      .sa-stat-item:last-child { border-bottom: none; }
+      .sa-trust-bar { flex-direction: column; }
+      .sa-trust-badges { margin-left: 0; }
+      .sa-process-line::before { display: none; }
+      .sa-cta-box { padding: 40px 20px; }
+      .sa-flow-arrow { transform: rotate(90deg); }
+    }
+  </style>
+
+  <!-- SEO Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Software Development",
+    "provider": {
+      "@type": "Organization",
+      "name": "CODEONE-X",
+      "url": "https://codeone-x.com",
+      "logo": "https://codeone-x.com/assets/images/cs/codeone-x_logo.png",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "No 01, Lake Crescent",
+        "addressLocality": "Colombo 02",
+        "addressCountry": "LK"
+      }
+    },
+    "description": "Custom software development with PHP, React, Next.js and Node.js on MySQL, hosted on DigitalOcean VPS and cPanel, with GDPR-compliant Data Controller / Data Processor systems built by a Sri Lanka based engineering team.",
+    "areaServed": ["LK", "US", "GB", "AU", "CA", "DE"],
+    "serviceType": "Software Development"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a Data Controller and does CODEONE-X act as one?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A Data Controller decides why and how personal data is processed, while a Data Processor acts on the controller's instructions. CODEONE-X typically operates as your Data Processor, building systems to your specification under a signed Data Processing Agreement, while you remain the Data Controller." }
+      },
+      {
+        "@type": "Question",
+        "name": "Can CODEONE-X build GDPR-compliant systems for international clients?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. We design data pipelines and applications around data minimisation, encryption at rest and in transit, role-based access, audit logging, and regional data residency to support GDPR, CCPA and local Sri Lankan data protection requirements." }
+      },
+      {
+        "@type": "Question",
+        "name": "What hosting and infrastructure does CODEONE-X use?",
+        "acceptedAnswer": { "@type": "Answer", "text": "We deploy on DigitalOcean VPS infrastructure, managed through cPanel/WHM, paired with Nginx and Git-based deployment pipelines for PHP, React, Next.js and Node.js applications." }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <div class="body-overlay"></div>
+
+  <!-- Preloader -->
+  <div class="tj-preloader is-loading">
+    <div class="tj-preloader-inner">
+      <div class="tj-preloader-ball-wrap">
+        <div class="tj-preloader-ball-inner-wrap">
+          <div class="tj-preloader-ball-inner">
+            <div class="tj-preloader-ball"></div>
+          </div>
+          <div class="tj-preloader-ball-shadow"></div>
+        </div>
+        <div class="tj-preloader-text" id="tj-weave-anim">Loading...</div>
+      </div>
+    </div>
+    <div class="tj-preloader-overlay"></div>
+  </div>
+
+  <div id="tj-back-to-top"><span id="tj-back-to-top-percentage"></span></div>
+
+  <!-- Offcanvas Menu (Desktop) -->
+  <div class="tj-offcanvas-area d-none d-lg-block">
+    <div class="hamburger_bg"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo">
+            <a class="mobile_logo" href="https://CODEONE-X.com/">
+              <img alt="CODEONE-X" src="https://CODEONE-X.com/wp-content/uploads/2023/05/MicrosoftTeams-image-white-e1684730580326.png" />
+            </a>
+          </div>
+          <div class="hamburger_close">
+            <button class="hamburger_close_btn"><i class="fa-thin fa-times"></i></button>
+          </div>
+        </div>
+        <div class="offcanvas-text">
+          <p>World class tech talents through effective offshore remote team building.</p>
+        </div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="subtitle">Phone</span>
+              <a class="contact-link" href="tel:94706400357">+94 70 6400 357</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Email</span>
+              <a class="contact-link" href="mailto:hello@codeone-x.com">hello@codeone-x.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Location</span>
+              <span class="contact-link">No 01, Lake Crescent, Colombo 02, Sri Lanka.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-3">
+          <ul>
+            <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hamburger Menu (Mobile) -->
+  <div class="hamburger-area d-lg-none">
+    <div class="hamburger_bg"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo">
+            <a class="mobile_logo" href="https://CODEONE-X.com/">
+              <img alt="CODEONE-X" src="https://CODEONE-X.com/wp-content/uploads/2023/05/MicrosoftTeams-image-white-e1684730580326.png" />
+            </a>
+          </div>
+          <div class="hamburger_close">
+            <button class="hamburger_close_btn"><i class="fa-thin fa-times"></i></button>
+          </div>
+        </div>
+        <div class="hamburger_menu">
+          <div class="mobile_menu"></div>
+        </div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="subtitle">Phone</span>
+              <a class="contact-link" href="tel:94706400357">+94 70 6400 357</a>
+            </div>
+            <div class="contact-item">
+              <span class="subtitle">Email</span>
+              <a class="contact-link" href="mailto:hello@codeone-x.com">hello@codeone-x.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-3">
+          <ul>
+            <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+            <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header-area header-2 header-5 header-absolute section-gap-x">
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12">
+          <div class="header-wrapper">
+            <div class="site_logo">
+              <a class="logo" href="https://CODEONE-X.com/"><img alt="CODEONE-X" src="assets/images/cs/codeone-x_logo.png" /></a>
+            </div>
+            <div class="menu-area d-none d-lg-inline-flex align-items-center">
+              <nav id="mobile-menu" class="mainmenu">
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li class="has-dropdown current-menu-ancestor">
+                    <a href="service.html">Services</a>
+                    <ul class="sub-menu">
+                      <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                      <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                      <li class="current-menu-item"><a href="software-development.html">Software Development</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="portfolio.html">Business Cases</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="header-right-item d-none d-lg-inline-flex">
+              <div class="menu_bar menu_offcanvas d-none d-lg-inline-flex"><span></span><span></span><span></span></div>
+            </div>
+            <div class="menu_bar mobile_menu_bar d-lg-none"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Header -->
+  <header class="header-area header-2 header-duplicate header-sticky section-gap-x">
+    <div class="">
+      <div class="row">
+        <div class="col-12">
+          <div class="header-wrapper">
+            <div class="site_logo">
+              <a class="logo" href="https://CODEONE-X.com/"><img alt="CODEONE-X" src="assets/images/cs/codeone-x_logo.png" /></a>
+            </div>
+            <div class="menu-area d-none d-lg-inline-flex align-items-center">
+              <nav class="mainmenu">
+                <ul>
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="about.html">About</a></li>
+                  <li class="has-dropdown current-menu-ancestor">
+                    <a href="service.html">Services</a>
+                    <ul class="sub-menu">
+                      <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                      <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                      <li class="current-menu-item"><a href="software-development.html">Software Development</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="portfolio.html">Business Cases</a></li>
+                  <li><a href="blog.html">Blog</a></li>
+                  <li><a href="contact.html">Contact</a></li>
+                </ul>
+              </nav>
+            </div>
+            <div class="header-right-item d-none d-lg-inline-flex">
+              <div class="menu_bar menu_offcanvas d-none d-lg-inline-flex"><span></span><span></span><span></span></div>
+            </div>
+            <div class="menu_bar mobile_menu_bar d-lg-none"><span></span><span></span><span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main class="site-main" id="primary">
+
+        <!-- ══════════════════════════════════
+             SECTION 1: PAGE BANNER / HERO
+        ══════════════════════════════════ -->
+        <section class="sa-page-banner section-gap-x">
+          <div class="banner-bg" style="position:absolute;inset:0;overflow:hidden;z-index:0;">
+            <video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;opacity:.12;">
+              <source src="assets/video/ai4.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="container" style="position:relative;z-index:1;">
+            <div class="row align-items-center">
+              <div class="col-lg-7">
+                <!-- Breadcrumb -->
+                <div class="sa-breadcrumb wow fadeInUp" data-wow-delay=".2s">
+                  <a href="index.html">Home</a>
+                  <i class="tji-arrow-right" style="font-size:10px;"></i>
+                  <a href="service.html">Services</a>
+                  <i class="tji-arrow-right" style="font-size:10px;"></i>
+                  <span>Software Development</span>
+                </div>
+
+                <div class="sa-hero-badge wow fadeInUp" data-wow-delay=".3s">
+                  <i class="fa-solid fa-shield-check"></i>
+                  ISO/IEC 27001:2022 Certified &nbsp;·&nbsp; Colombo's Trusted Software Development Partner
+                </div>
+
+                <!-- H1 — Primary SEO keyword -->
+                <h1 class="text-anim wow fadeInUp" data-wow-delay=".4s">
+                  Software Development<br>
+                  <span>Built in Sri Lanka, Trusted Worldwide.</span>
+                </h1>
+
+                <p class="hero-sub wow fadeInUp" data-wow-delay=".5s">
+                  CODEONE-X designs and builds custom software with PHP, React, Next.js and Node.js on MySQL — hosted on DigitalOcean VPS &amp; cPanel — engineered around secure data handling, data processing, and Data Controller-grade compliance from day one.
+                </p>
+
+                <div class="sa-hero-ctas wow fadeInUp" data-wow-delay=".6s">
+                  <a class="tj-primary-btn" href="contact.html">
+                    <span class="btn-text"><span>Get a Free Consultation</span></span>
+                    <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                  </a>
+                  <a class="tj-outline-btn" href="#how-it-works">
+                    <i class="tji-play-circle"></i> See Our Process
+                  </a>
+                </div>
+              </div>
+
+              <div class="col-lg-5 d-none d-lg-block wow fadeInRight" data-wow-delay=".5s">
+                <!-- Stats panel -->
+                <div class="sa-stats">
+                  <div class="sa-stat-item">
+                    <div class="sa-stat-num odometer" data-count="100">0</div>
+                    <div style="font-size:13px;font-weight:700;color:var(--tj-brand-orange);">%</div>
+                    <div class="sa-stat-label">PHP/Node Builds</div>
+                  </div>
+                  <div class="sa-stat-item">
+                    <div class="sa-stat-num odometer" data-count="27001">0</div>
+                    <div style="font-size:13px;font-weight:700;color:var(--tj-brand-orange);">ISO</div>
+                    <div class="sa-stat-label">Certified Security</div>
+                  </div>
+                  <div class="sa-stat-item">
+                    <div class="sa-stat-num odometer" data-count="98">0</div>
+                    <div style="font-size:13px;font-weight:700;color:var(--tj-brand-orange);">%</div>
+                    <div class="sa-stat-label">Client Retention</div>
+                  </div>
+                  <div class="sa-stat-item">
+                    <div class="sa-stat-num odometer" data-count="50">0</div>
+                    <div style="font-size:13px;font-weight:700;color:var(--tj-brand-orange);">+</div>
+                    <div class="sa-stat-label">Projects Shipped</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Trust Bar -->
+            <div class="row mt-5 wow fadeInUp" data-wow-delay=".7s">
+              <div class="col-12">
+                <div class="sa-trust-bar">
+                  <div class="sa-trust-label">Trusted by</div>
+                  <div class="sa-trust-logos">
+                    <div class="sa-logo-pill">Acme Corp 🇺🇸</div>
+                    <div class="sa-logo-pill">TechStart UK 🇬🇧</div>
+                    <div class="sa-logo-pill">FinFlow AU 🇦🇺</div>
+                    <div class="sa-logo-pill">+ 46 more</div>
+                  </div>
+                  <div class="sa-trust-badges">
+                    <div class="sa-badge"><i class="fa-solid fa-star"></i> Clutch 4.9</div>
+                    <div class="sa-badge"><i class="fa-solid fa-check-circle"></i> GoodFirms</div>
+                    <div class="sa-badge"><i class="fa-solid fa-shield-check"></i> ISO 27001</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 2: PAIN POINTS
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>The Problem</span>
+                <h2 class="sec-title text-anim">Most Software Projects <span>Fail at the Data Layer.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:540px;margin:12px auto 0;">Slow delivery, brittle architecture, and compliance gaps. Here's why companies across Sri Lanka, the US, UK and Australia choose CODEONE-X instead.</p>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-pain-card">
+                  <div class="sa-pain-icon">🧱</div>
+                  <div class="sa-pain-title">Legacy, Unscalable Systems</div>
+                  <div class="sa-pain-text">On-premise monoliths break under load and cost a fortune to maintain or migrate.</div>
+                  <div class="sa-pain-fix"><i class="tji-arrow-right"></i> We build on a modern, proven stack from day one</div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-pain-card">
+                  <div class="sa-pain-icon">🗃️</div>
+                  <div class="sa-pain-title">Messy, Unstructured Data</div>
+                  <div class="sa-pain-text">Disconnected data sources and no clear data ownership slow every decision your team makes.</div>
+                  <div class="sa-pain-fix"><i class="tji-arrow-right"></i> Clean pipelines, single source of truth</div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="sa-pain-card">
+                  <div class="sa-pain-icon">⚖️</div>
+                  <div class="sa-pain-title">Compliance Blind Spots</div>
+                  <div class="sa-pain-text">No clarity on who's the Data Controller vs Data Processor — a costly gap under GDPR and local data laws.</div>
+                  <div class="sa-pain-fix"><i class="tji-arrow-right"></i> Compliance mapped before a line of code</div>
+                </div>
+              </div>
+              <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".5s">
+                <div class="sa-pain-card">
+                  <div class="sa-pain-icon">🐢</div>
+                  <div class="sa-pain-title">Slow Release Cycles</div>
+                  <div class="sa-pain-text">Manual deployments and no CI/CD mean weeks between an idea and it reaching production.</div>
+                  <div class="sa-pain-fix"><i class="tji-arrow-right"></i> Automated pipelines, ship daily</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 3: SERVICES WE OFFER
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>What We Offer</span>
+                <h2 class="sec-title text-anim">Custom Software, <span>Cloud-First.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:560px;margin:12px auto 0;">From application code to the data layer behind it — built, hosted and governed end-to-end.</p>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-service-card">
+                  <div class="sa-svc-icon"><i class="tji-innovative"></i></div>
+                  <h4 class="sa-svc-title">Custom Web &amp; Application Development</h4>
+                  <p class="sa-svc-desc">Bespoke web applications and platforms built with PHP, React, Next.js and Node.js on MySQL — fast, maintainable code suited to growing Sri Lankan and global businesses.</p>
+                  <div class="sa-role-tags">
+                    <span class="sa-role-tag">PHP</span><span class="sa-role-tag">React</span><span class="sa-role-tag">Next.js</span><span class="sa-role-tag">Node.js</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-service-card">
+                  <div class="sa-svc-icon"><i class="tji-team"></i></div>
+                  <h4 class="sa-svc-title">Data Handling &amp; Data Processing</h4>
+                  <p class="sa-svc-desc">End-to-end data pipelines on MySQL — ingestion, transformation, storage and processing — designed for accuracy, auditability and low-latency access via Node.js &amp; PHP services.</p>
+                  <div class="sa-role-tags">
+                    <span class="sa-role-tag">MySQL</span><span class="sa-role-tag">ETL / ELT</span><span class="sa-role-tag">REST APIs</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="sa-service-card">
+                  <div class="sa-svc-icon"><i class="tji-growth"></i></div>
+                  <h4 class="sa-svc-title">Data Controller &amp; Compliance Engineering</h4>
+                  <p class="sa-svc-desc">We help you define and operate Data Controller / Data Processor responsibilities in code — consent management, retention rules, and access controls built in, not bolted on.</p>
+                  <div class="sa-role-tags">
+                    <span class="sa-role-tag">GDPR</span><span class="sa-role-tag">DPA</span><span class="sa-role-tag">Access Control</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-service-card">
+                  <div class="sa-svc-icon"><i class="tji-worldwide"></i></div>
+                  <h4 class="sa-svc-title">VPS Hosting &amp; Server Management</h4>
+                  <p class="sa-svc-desc">DigitalOcean VPS deployments with cPanel/WHM management, Nginx configuration, SSL, automated backups and Git-based deployment pipelines.</p>
+                  <div class="sa-role-tags">
+                    <span class="sa-role-tag">DigitalOcean</span><span class="sa-role-tag">cPanel / WHM</span><span class="sa-role-tag">Nginx</span><span class="sa-role-tag">Git CI/CD</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-service-card">
+                  <div class="sa-svc-icon"><i class="tji-plus"></i></div>
+                  <h4 class="sa-svc-title">API &amp; Systems Integration</h4>
+                  <p class="sa-svc-desc">Connect your CRM, ERP, payment gateways and third-party services through secure, well-documented APIs that keep your data layer consistent.</p>
+                  <div class="sa-role-tags">
+                    <span class="sa-role-tag">REST</span><span class="sa-role-tag">GraphQL</span><span class="sa-role-tag">Webhooks</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="sa-service-card">
+                  <div class="sa-svc-icon"><i class="tji-complete"></i></div>
+                  <h4 class="sa-svc-title">Data Security &amp; Auditing</h4>
+                  <p class="sa-svc-desc">Encryption in transit and at rest, role-based access, and full audit trails — engineered to satisfy enterprise and regulator scrutiny.</p>
+                  <div class="sa-role-tags">
+                    <span class="sa-role-tag">Encryption</span><span class="sa-role-tag">Audit Logs</span><span class="sa-role-tag">Pen Testing</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 3B: DATA HANDLING FLOW
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>How We Handle Data</span>
+                <h2 class="sec-title text-anim">From Raw Data to <span>Governed, Reliable Insight.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:560px;margin:12px auto 0;">Every CODEONE-X build follows a clear data lifecycle, with your business as the named Data Controller at every step.</p>
+              </div>
+            </div>
+            <div class="row wow fadeInUp" data-wow-delay=".3s">
+              <div class="col-12">
+                <div class="sa-flow">
+                  <div class="sa-flow-node">
+                    <div class="icon">📥</div>
+                    <div class="label">Data Ingestion</div>
+                    <div class="sub">Secure intake from apps, devices &amp; third parties</div>
+                  </div>
+                  <div class="sa-flow-arrow"><i class="tji-arrow-right"></i></div>
+                  <div class="sa-flow-node">
+                    <div class="icon">🛡️</div>
+                    <div class="label">Data Processing</div>
+                    <div class="sub">Validation, transformation &amp; enrichment via Node.js/PHP services</div>
+                  </div>
+                  <div class="sa-flow-arrow"><i class="tji-arrow-right"></i></div>
+                  <div class="sa-flow-node">
+                    <div class="icon">🗄️</div>
+                    <div class="label">Storage &amp; Governance</div>
+                    <div class="sub">MySQL, encrypted, access-controlled, retention-managed</div>
+                  </div>
+                  <div class="sa-flow-arrow"><i class="tji-arrow-right"></i></div>
+                  <div class="sa-flow-node">
+                    <div class="icon">📊</div>
+                    <div class="label">Insight &amp; Action</div>
+                    <div class="sub">Dashboards, APIs &amp; downstream systems — under your control</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 4: HOW IT WORKS
+        ══════════════════════════════════ -->
+        <section id="how-it-works" class="h10-process section-gap section-gap-x tj-sticky-panel-3-container" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Our Process</span>
+                <h2 class="sec-title text-anim">From Brief to Deployed <span>Software.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:500px;margin:12px auto 0;">A structured, transparent delivery process — built for cloud and data-heavy products.</p>
+              </div>
+            </div>
+            <div class="row sa-process-line row-gap-4">
+              <div class="col wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-step">
+                  <div class="sa-step-num">01</div>
+                  <div class="sa-step-time">Week 1</div>
+                  <div class="sa-step-title">Discovery &amp; Data Mapping</div>
+                  <div class="sa-step-desc">We map your data sources, flows and compliance obligations.</div>
+                </div>
+              </div>
+              <div class="col wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-step">
+                  <div class="sa-step-num">02</div>
+                  <div class="sa-step-time">Week 2</div>
+                  <div class="sa-step-title">Architecture &amp; Server Setup</div>
+                  <div class="sa-step-desc">Stack, database schema and VPS/hosting setup agreed upfront.</div>
+                </div>
+              </div>
+              <div class="col wow fadeInUp" data-wow-delay=".4s">
+                <div class="sa-step">
+                  <div class="sa-step-num">03</div>
+                  <div class="sa-step-time">Sprints</div>
+                  <div class="sa-step-title">Agile Development</div>
+                  <div class="sa-step-desc">2-week sprints with demos, full visibility into progress.</div>
+                </div>
+              </div>
+              <div class="col wow fadeInUp" data-wow-delay=".5s">
+                <div class="sa-step">
+                  <div class="sa-step-num">04</div>
+                  <div class="sa-step-time">Ongoing</div>
+                  <div class="sa-step-title">QA &amp; Security Testing</div>
+                  <div class="sa-step-desc">Automated tests, code review and penetration testing before release.</div>
+                </div>
+              </div>
+              <div class="col wow fadeInUp" data-wow-delay=".6s">
+                <div class="sa-step">
+                  <div class="sa-step-num">05</div>
+                  <div class="sa-step-time">Launch+</div>
+                  <div class="sa-step-title">Deploy &amp; Support</div>
+                  <div class="sa-step-desc">Deployment to DigitalOcean VPS/cPanel plus ongoing monitoring and support SLAs.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 5: TECH STACK
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Technologies</span>
+                <h2 class="sec-title text-anim">Cloud &amp; Data Stack <span>We Build On.</span></h2>
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-tech-grid">
+                  <span class="sa-tech-pill featured">🐘 PHP</span>
+                  <span class="sa-tech-pill featured">⚛ React</span>
+                  <span class="sa-tech-pill featured">▲ Next.js</span>
+                  <span class="sa-tech-pill featured">🟢 Node.js</span>
+                  <span class="sa-tech-pill featured">🗄 MySQL</span>
+                  <span class="sa-tech-pill featured">🌊 DigitalOcean VPS</span>
+                  <span class="sa-tech-pill featured">⚙ cPanel</span>
+                  <span class="sa-tech-pill">Laravel</span>
+                  <span class="sa-tech-pill">Express.js</span>
+                  <span class="sa-tech-pill">TypeScript</span>
+                  <span class="sa-tech-pill">REST APIs</span>
+                  <span class="sa-tech-pill">GraphQL</span>
+                  <span class="sa-tech-pill">Redis</span>
+                  <span class="sa-tech-pill">Docker</span>
+                  <span class="sa-tech-pill">Nginx</span>
+                  <span class="sa-tech-pill">WHM</span>
+                  <span class="sa-tech-pill">Let's Encrypt SSL</span>
+                  <span class="sa-tech-pill">PM2</span>
+                  <span class="sa-tech-pill">phpMyAdmin</span>
+                  <span class="sa-tech-pill">Git CI/CD</span>
+                  <span class="sa-tech-pill">WordPress</span>
+                  <span class="sa-tech-pill">Tailwind CSS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 6: VS COMPARISON
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Why CODEONE-X</span>
+                <h2 class="sec-title text-anim">Not Every Software Partner <span>Handles Data Right.</span></h2>
+              </div>
+            </div>
+            <div class="row justify-content-center wow fadeInUp" data-wow-delay=".3s">
+              <div class="col-lg-10">
+                <table class="vs-table">
+                  <thead>
+                    <tr>
+                      <th>Feature</th>
+                      <th style="color:var(--tj-brand-orange);">CODEONE-X ✓</th>
+                      <th>Generic Dev Agency</th>
+                      <th>In-House Build</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Modern stack (PHP/React/Next/Node)</td><td class="yes">Default, every project</td><td>Often outdated stack</td><td>Depends on team</td></tr>
+                    <tr><td>Data Controller / Processor clarity</td><td class="yes">Defined &amp; documented</td><td>Rarely addressed</td><td>Often undocumented</td></tr>
+                    <tr><td>GDPR / data protection by design</td><td class="yes">Built into architecture</td><td>Add-on, if at all</td><td>Varies</td></tr>
+                    <tr><td>Cost vs onshore agency</td><td class="yes">Up to 60% saving</td><td>Full onshore cost</td><td>Salaries + overhead</td></tr>
+                    <tr><td>NDA &amp; Data Processing Agreement</td><td class="yes">Always included</td><td>Optional</td><td>N/A</td></tr>
+                    <tr><td>ISO 27001 certified</td><td class="yes">Yes</td><td>No</td><td>N/A</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 7: TESTIMONIALS
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Client Results</span>
+                <h2 class="sec-title text-anim">What Our <span>Clients Say.</span></h2>
+              </div>
+            </div>
+            <div class="row row-gap-4">
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-testi-card">
+                  <div class="sa-testi-stars">★★★★★</div>
+                  <p class="sa-testi-text">"CODEONE-X rebuilt our data pipeline from scratch and finally gave us a clear answer on who controls what data. Our compliance audit passed without a single finding."</p>
+                  <div class="sa-testi-author">
+                    <div class="sa-avatar">JM</div>
+                    <div>
+                      <div class="sa-author-name">James Mitchell</div>
+                      <div class="sa-author-role">CTO, Acme SaaS — San Francisco</div>
+                    </div>
+                    <div class="sa-author-flag">🇺🇸</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-testi-card">
+                  <div class="sa-testi-stars">★★★★★</div>
+                  <p class="sa-testi-text">"They rebuilt our platform on Next.js and Node.js, migrated our database to MySQL on a DigitalOcean VPS with zero downtime, and set up proper data governance around it. Genuinely the most thorough team we've worked with."</p>
+                  <div class="sa-testi-author">
+                    <div class="sa-avatar">SR</div>
+                    <div>
+                      <div class="sa-author-name">Sarah Reynolds</div>
+                      <div class="sa-author-role">VP Engineering, FinFlow — London</div>
+                    </div>
+                    <div class="sa-author-flag">🇬🇧</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="sa-testi-card">
+                  <div class="sa-testi-stars">★★★★★</div>
+                  <p class="sa-testi-text">"As a Colombo-based startup, finding a local team that understood cloud architecture and data compliance this well was a relief. Highly recommend CODEONE-X."</p>
+                  <div class="sa-testi-author">
+                    <div class="sa-avatar">NP</div>
+                    <div>
+                      <div class="sa-author-name">Nadeesha Perera</div>
+                      <div class="sa-author-role">Founder, LankaPay Tech — Colombo</div>
+                    </div>
+                    <div class="sa-author-flag">🇱🇰</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 8: PRICING
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x" style="background:rgba(255,255,255,.02);">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>Transparent Pricing</span>
+                <h2 class="sec-title text-anim">No Hidden Fees. <span>No Surprises.</span></h2>
+                <p style="font-size:15px;color:var(--tj-text-2);max-width:460px;margin:12px auto 0;">Engagement models that scale with your project, from MVP to enterprise platform.</p>
+              </div>
+            </div>
+            <div class="row row-gap-4 justify-content-center">
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-price-card">
+                  <div class="sa-price-tier">MVP Build</div>
+                  <div class="sa-price-val">$25</div>
+                  <div class="sa-price-unit">/ hr · single squad</div>
+                  <ul class="sa-price-list">
+                    <li><i class="tji-check"></i> 1–2 developers</li>
+                    <li><i class="tji-check"></i> Cloud architecture included</li>
+                    <li><i class="tji-check"></i> Weekly progress reports</li>
+                    <li><i class="tji-check"></i> NDA &amp; DPA included</li>
+                    <li><i class="tji-check"></i> 14-day quality guarantee</li>
+                  </ul>
+                  <a class="tj-primary-btn w-100 justify-content-center" href="contact.html">
+                    <span class="btn-text"><span>Get Started</span></span>
+                    <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-price-card featured">
+                  <div class="sa-popular-tag">MOST POPULAR</div>
+                  <div class="sa-price-tier">Growth Platform</div>
+                  <div class="sa-price-val">$20</div>
+                  <div class="sa-price-unit">/ hr · 3–5 engineers</div>
+                  <ul class="sa-price-list">
+                    <li><i class="tji-check"></i> Full-stack + data engineer</li>
+                    <li><i class="tji-check"></i> Dedicated tech lead</li>
+                    <li><i class="tji-check"></i> CI/CD pipeline setup</li>
+                    <li><i class="tji-check"></i> Data governance design</li>
+                    <li><i class="tji-check"></i> Dedicated account manager</li>
+                  </ul>
+                  <a class="tj-primary-btn w-100 justify-content-center" href="contact.html">
+                    <span class="btn-text"><span>Get Started</span></span>
+                    <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                  </a>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+                <div class="sa-price-card">
+                  <div class="sa-price-tier">Enterprise</div>
+                  <div class="sa-price-val" style="font-size:28px;padding-top:6px;">Custom</div>
+                  <div class="sa-price-unit">Full engineering pod</div>
+                  <ul class="sa-price-list">
+                    <li><i class="tji-check"></i> 10+ engineers</li>
+                    <li><i class="tji-check"></i> Data Controller advisory</li>
+                    <li><i class="tji-check"></i> SLA guaranteed</li>
+                    <li><i class="tji-check"></i> Dedicated security audits</li>
+                    <li><i class="tji-check"></i> White-label option</li>
+                  </ul>
+                  <a class="tj-primary-btn w-100 justify-content-center" href="contact.html">
+                    <span class="btn-text"><span>Let's Talk</span></span>
+                    <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 9: FAQ
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 text-center mb-5">
+                <span class="sub-title wow fadeInUp" data-wow-delay=".2s"><i class="tji-box"></i>FAQ</span>
+                <h2 class="sec-title text-anim">Common Questions, <span>Honest Answers.</span></h2>
+              </div>
+            </div>
+            <div class="row justify-content-center">
+              <div class="col-lg-8 wow fadeInUp" data-wow-delay=".3s">
+                <div class="sa-faq-item" onclick="this.classList.toggle('open')">
+                  <div class="sa-faq-q">What is a Data Controller and does CODEONE-X act as one? <span class="faq-toggle">+</span></div>
+                  <div class="sa-faq-a">A Data Controller decides why and how personal data is processed. A Data Processor acts on the controller's instructions. CODEONE-X typically operates as your Data Processor, building systems to your specification under a signed Data Processing Agreement — you remain the Data Controller and retain full ownership and decision-making authority over the data.</div>
+                </div>
+                <div class="sa-faq-item" onclick="this.classList.toggle('open')">
+                  <div class="sa-faq-q">Can CODEONE-X build GDPR-compliant systems for international clients? <span class="faq-toggle">+</span></div>
+                  <div class="sa-faq-a">Yes. We design data pipelines and applications around data minimisation, encryption at rest and in transit, role-based access, audit logging, and regional data residency to support GDPR, CCPA, and Sri Lanka's Personal Data Protection Act.</div>
+                </div>
+                <div class="sa-faq-item" onclick="this.classList.toggle('open')">
+                  <div class="sa-faq-q">What hosting and infrastructure does CODEONE-X use? <span class="faq-toggle">+</span></div>
+                  <div class="sa-faq-a">We deploy on DigitalOcean VPS infrastructure, managed through cPanel/WHM for straightforward server administration, SSL, backups and email — paired with Nginx and Git-based deployment pipelines for our PHP, React, Next.js and Node.js applications.</div>
+                </div>
+                <div class="sa-faq-item" onclick="this.classList.toggle('open')">
+                  <div class="sa-faq-q">Do you work with companies based in Sri Lanka as well as overseas? <span class="faq-toggle">+</span></div>
+                  <div class="sa-faq-a">Absolutely. We're headquartered in Colombo and work with local Sri Lankan businesses as well as clients across the US, UK, Australia, Canada and Germany — all built and supported from the same Colombo engineering team.</div>
+                </div>
+                <div class="sa-faq-item" onclick="this.classList.toggle('open')">
+                  <div class="sa-faq-q">How is data processed and stored to keep it secure? <span class="faq-toggle">+</span></div>
+                  <div class="sa-faq-a">All data is encrypted in transit and at rest, access is role-based and logged, and processing pipelines are built with clear retention and deletion rules from the outset — not added after launch.</div>
+                </div>
+                <div class="sa-faq-item" onclick="this.classList.toggle('open')">
+                  <div class="sa-faq-q">What if I already have an existing system that needs rebuilding? <span class="faq-toggle">+</span></div>
+                  <div class="sa-faq-a">We regularly modernise legacy systems — migrating them to the cloud, restructuring the data layer, and introducing proper data governance without disrupting your live operations.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 10: CXO QUOTE
+        ══════════════════════════════════ -->
+        <section class="cxo-quote section-gap-x">
+          <div class="container">
+            <div class="row justify-content-center">
+              <div class="col-xl-10">
+                <div class="cxo-quote-inner">
+                  <p class="cxo-quote-text">"At CodeOne-X, software is never just code — it's the data behind it that determines whether a system is trustworthy. Every project we build in Colombo is engineered around clear data ownership, secure processing, and a proven stack of PHP, React, Next.js and Node.js on MySQL, hosted reliably on DigitalOcean VPS with cPanel. Our team's technical depth, combined with strong English proficiency, means our clients in Sri Lanka and abroad get the same level of rigour, wherever they are."</p>
+                  <div class="cxo-quote-author">
+                    <div class="name">Madhushan Raigamage</div>
+                    <div class="role">CXO, CodeOne-X</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════════
+             SECTION 11: FINAL CTA
+        ══════════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 wow fadeInUp" data-wow-delay=".2s">
+                <div class="sa-cta-box">
+                  <span class="sub-title" style="display:inline-flex;margin-bottom:16px;"><i class="tji-box"></i>Get Started Today</span>
+                  <h2>Ready to Build Reliable <span>Software?</span></h2>
+                  <p>Talk to our Colombo-based engineering team — get a free architecture &amp; data review within 24 hours.</p>
+                  <div class="sa-cta-form">
+                    <input class="sa-cta-input" type="email" placeholder="Your work email address" />
+                    <a class="tj-primary-btn" href="contact.html">
+                      <span class="btn-text"><span>Book a Call →</span></span>
+                    </a>
+                  </div>
+                  <p class="sa-cta-note">🔒 No spam · No credit card required · NDA available on request</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Footer (identical to index.html) -->
+      <footer class="tj-footer-section footer-2 h5-footer section-gap-x">
+        <div class="footer-top">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="footer-subscribe h5-footer-subscribe wow fadeInUp" data-wow-delay=".3s">
+                  <h2 class="title text-anim">Subscribe to Our Newsletter.</h2>
+                  <div class="subscribe-form">
+                    <form action="#">
+                      <input name="email" placeholder="Enter email" type="email" />
+                      <button class="tj-primary-btn d-none d-sm-flex" type="submit">
+                        <span class="btn-text"><span>Subscribe Now</span></span>
+                        <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                      </button>
+                      <label for="agree2"><input id="agree2" type="checkbox" />Agree to our <a href="#">Terms &amp; Condition?</a></label>
+                      <button class="tj-primary-btn d-flex d-sm-none" type="submit">
+                        <span class="btn-text"><span>Subscribe Now</span></span>
+                        <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-main-area">
+          <div class="container">
+            <div class="row justify-content-between">
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-1 wow fadeInUp" data-wow-delay=".1s">
+                  <div class="footer-logo">
+                    <a href="https://codeone-x.com/"><img alt="CodeOne-X" src="assets/images/cs/codeone-x_logo.png" /></a>
+                  </div>
+                  <div class="footer-text">
+                    <p>World class tech talents through effective offshore remote team building.</p>
+                  </div>
+                  <div class="iso-footer-badge" style="display:flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08);border-radius:6px;margin-top:16px;">
+                    <span style="color:var(--tj-brand-orange);font-size:14px;"><i class="fa-solid fa-shield-check"></i></span>
+                    <span style="color:#fff;font-size:11px;font-weight:500;letter-spacing:.5px;">ISO 27001 SECURE</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-2 widget-nav-menu wow fadeInUp" data-wow-delay=".3s">
+                  <h5 class="title">Services</h5>
+                  <ul>
+                    <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                    <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                    <li><a href="software-development.html">Software Development</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-3 widget-nav-menu wow fadeInUp" data-wow-delay=".5s">
+                  <h5 class="title">Resources</h5>
+                  <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Business Cases</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget widget-contact wow fadeInUp" data-wow-delay=".7s">
+                  <h5 class="title">Our Office</h5>
+                  <div class="footer-contact-info">
+                    <div class="contact-item"><span>No 01, Lake Crescent, Colombo 02, Sri Lanka.</span></div>
+                    <div class="contact-item">
+                      <a href="tel:94112746010"> +94 11 274 6010</a>
+                      <a href="tel:94703256356"> +94 70 325 6356</a>
+                      <a href="mailto:hello@codeone-x.com"> hello@codeone-x.com</a>
+                    </div>
+                    <div class="contact-item"><span><i class="tji-clock"></i> Mon-Fri 10am-10pm</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tj-copyright-area-2 h5-footer-copyright">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="copyright-content-area">
+                  <div class="copyright-text">
+                    <p>© 2025 <a href="https://codeone-x.com/" target="_blank">CodeOne-X</a> All right reserved</p>
+                  </div>
+                  <div class="social-links style-3">
+                    <ul>
+                      <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                      <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                      <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                      <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    </ul>
+                  </div>
+                  <div class="copyright-menu">
+                    <ul>
+                      <li><a href="contact.html">Privacy Policy</a></li>
+                      <li><a href="contact.html">Terms &amp; Condition</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-shape-1"><img alt="" src="assets/images/shape/pattern-2.svg" /></div>
+        <div class="bg-shape-2"><img alt="" src="assets/images/shape/pattern-3.svg" /></div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- JS (same as index.html) -->
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/ScrollSmoother.js"></script>
+  <script src="assets/js/gsap-scroll-to-plugin.min.js"></script>
+  <script src="assets/js/gsap-scroll-trigger.min.js"></script>
+  <script src="assets/js/gsap-split-text.min.js"></script>
+  <script src="assets/js/jquery.nice-select.min.js"></script>
+  <script src="assets/js/swiper.min.js"></script>
+  <script src="assets/js/odometer.min.js"></script>
+  <script src="assets/js/venobox.min.js"></script>
+  <script src="assets/js/appear.min.js"></script>
+  <script src="assets/js/wow.min.js"></script>
+  <script src="assets/js/meanmenu.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

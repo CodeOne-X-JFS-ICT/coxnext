@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="ie=edge" http-equiv="x-ua-compatible" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <meta content="CODEONE-X Blog — Insights on IT staff augmentation, software development, dedicated teams, data handling and tech trends from Sri Lanka's leading IT talent partner." name="description" />
+  <meta content="IT staff augmentation blog, software development tips Sri Lanka, dedicated teams blog, PHP React Next.js Node.js tutorials, tech outsourcing insights Sri Lanka" name="keywords" />
+  <link rel="canonical" href="https://codeone-x.com/blog.html" />
+  <title>Blog — Tech Insights &amp; IT Outsourcing Tips | CODEONE-X</title>
+  <link href="assets/images/fav.png" rel="shortcut icon" type="image/x-icon" />
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/css/font-awesome-pro.min.css" rel="stylesheet" />
+  <link href="assets/css/animate.min.css" rel="stylesheet" />
+  <link href="assets/css/bexon-icons.css" rel="stylesheet" />
+  <link href="assets/css/nice-select.css" rel="stylesheet" />
+  <link href="assets/css/swiper.min.css" rel="stylesheet" />
+  <link href="assets/css/venobox.min.css" rel="stylesheet" />
+  <link href="assets/css/odometer-theme-default.css" rel="stylesheet" />
+  <link href="assets/css/meanmenu.css" rel="stylesheet" />
+  <link href="assets/css/main.css?v2" rel="stylesheet" />
+  <link href="assets/css/theme-dark.css?v3" rel="stylesheet" />
+
+  <style>
+    /* PAGE BANNER */
+    .bl-page-banner {
+      padding: 140px 0 70px;
+      position: relative;
+      overflow: hidden;
+    }
+    .bl-page-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 60% 50%, rgba(245,161,40,.07) 0%, transparent 65%);
+    }
+    .bl-breadcrumb { display: flex; gap: 8px; font-size: 12px; color: var(--tj-text-2); margin-bottom: 14px; align-items: center; position: relative; z-index: 1; }
+    .bl-breadcrumb a { color: var(--tj-text-2); text-decoration: none; }
+    .bl-breadcrumb a:hover { color: var(--tj-brand-orange); }
+    .bl-breadcrumb span { color: var(--tj-brand-orange); }
+    .bl-hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border: 1px solid rgba(245,161,40,.3);
+      border-radius: 30px;
+      background: rgba(245,161,40,.06);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .5px;
+      text-transform: uppercase;
+      color: var(--tj-brand-orange);
+      margin-bottom: 22px;
+      position: relative; z-index: 1;
+    }
+    .bl-page-banner h1 {
+      font-size: clamp(30px, 4.6vw, 52px);
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+      position: relative; z-index: 1;
+    }
+    .bl-page-banner h1 span { color: var(--tj-brand-orange); }
+    .bl-page-banner .hero-sub {
+      font-size: 15px;
+      color: var(--tj-text-2);
+      max-width: 560px;
+      line-height: 1.7;
+      position: relative; z-index: 1;
+    }
+
+    /* SEARCH + FILTER */
+    .bl-search-bar {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .bl-search-input-wrap {
+      flex: 1;
+      min-width: 240px;
+      position: relative;
+    }
+    .bl-search-input-wrap i {
+      position: absolute;
+      left: 16px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--tj-text-2);
+      font-size: 14px;
+    }
+    .bl-search-input {
+      width: 100%;
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 8px;
+      padding: 12px 16px 12px 42px;
+      color: var(--tj-text-1);
+      font-size: 13px;
+      outline: none;
+      transition: border-color .2s;
+    }
+    .bl-search-input:focus { border-color: var(--tj-brand-orange); }
+    .bl-search-input::placeholder { color: var(--tj-text-2); opacity: .7; }
+
+    .bl-filter-wrap { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 44px; }
+    .bl-filter-btn {
+      padding: 8px 20px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+      cursor: pointer;
+      transition: all .2s;
+      background: transparent;
+    }
+    .bl-filter-btn:hover,
+    .bl-filter-btn.active {
+      border-color: var(--tj-brand-orange);
+      color: var(--tj-brand-orange);
+      background: rgba(245,161,40,.06);
+    }
+
+    /* FEATURED (HERO) POST */
+    .bl-featured {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color .25s;
+      margin-bottom: 40px;
+    }
+    .bl-featured:hover { border-color: var(--tj-brand-orange); }
+    .bl-featured-img { height: 340px; overflow: hidden; position: relative; }
+    .bl-featured-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .bl-featured:hover .bl-featured-img img { transform: scale(1.03); }
+    .bl-featured-tag {
+      position: absolute;
+      top: 18px; left: 18px;
+      padding: 4px 14px;
+      border-radius: 20px;
+      background: rgba(245,161,40,.92);
+      color: #000;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .5px;
+    }
+    .bl-featured-body { padding: 36px; }
+    .bl-post-meta { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+    .bl-post-date { font-size: 11px; color: var(--tj-text-2); display: flex; align-items: center; gap: 5px; }
+    .bl-post-read { font-size: 11px; color: var(--tj-text-2); display: flex; align-items: center; gap: 5px; }
+    .bl-post-author { display: flex; align-items: center; gap: 8px; }
+    .bl-post-avatar {
+      width: 26px; height: 26px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--tj-brand-orange), #ff6b00);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 10px; font-weight: 800; color: #fff;
+    }
+    .bl-post-author-name { font-size: 11px; font-weight: 600; }
+    .bl-featured-body h2 { font-size: clamp(18px,2.4vw,26px); font-weight: 800; line-height: 1.3; margin-bottom: 12px; }
+    .bl-featured-body p { font-size: 14px; color: var(--tj-text-2); line-height: 1.7; margin-bottom: 22px; }
+    .bl-read-link {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 13px; font-weight: 700;
+      color: var(--tj-brand-orange);
+      text-decoration: none;
+    }
+    .bl-read-link:hover { text-decoration: underline; }
+
+    /* BLOG CARD */
+    .bl-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 14px;
+      overflow: hidden;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      transition: border-color .25s, transform .25s;
+    }
+    .bl-card:hover { border-color: var(--tj-brand-orange); transform: translateY(-4px); }
+    .bl-card-img { height: 190px; overflow: hidden; position: relative; }
+    .bl-card-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .bl-card:hover .bl-card-img img { transform: scale(1.05); }
+    .bl-card-tag {
+      position: absolute;
+      top: 12px; left: 12px;
+      padding: 3px 12px;
+      border-radius: 20px;
+      background: rgba(245,161,40,.9);
+      color: #000;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .4px;
+    }
+    .bl-card-body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    .bl-card-meta { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 12px; }
+    .bl-card-date { font-size: 11px; color: var(--tj-text-2); display: flex; align-items: center; gap: 4px; }
+    .bl-card-time { font-size: 11px; color: var(--tj-text-2); display: flex; align-items: center; gap: 4px; }
+    .bl-card-title { font-size: 15px; font-weight: 700; line-height: 1.4; margin-bottom: 10px; }
+    .bl-card-desc { font-size: 13px; color: var(--tj-text-2); line-height: 1.6; margin-bottom: 18px; flex: 1; }
+    .bl-card-footer {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--tj-color-border-1);
+    }
+    .bl-card-author { display: flex; align-items: center; gap: 8px; }
+    .bl-card-avatar {
+      width: 30px; height: 30px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--tj-brand-orange), #ff6b00);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 11px; font-weight: 800; color: #fff;
+    }
+    .bl-card-author-name { font-size: 12px; font-weight: 600; }
+    .bl-card-read-link {
+      font-size: 12px; font-weight: 700;
+      color: var(--tj-brand-orange);
+      text-decoration: none;
+      display: inline-flex; align-items: center; gap: 5px;
+      white-space: nowrap;
+    }
+    .bl-card-read-link:hover { text-decoration: underline; }
+
+    /* SIDEBAR */
+    .bl-sidebar-card {
+      background: var(--tj-color-theme-bg);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 12px;
+      padding: 26px;
+      margin-bottom: 24px;
+    }
+    .bl-sidebar-title {
+      font-size: 14px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--tj-color-border-1);
+    }
+    .bl-sidebar-title span { color: var(--tj-brand-orange); }
+
+    /* Popular posts */
+    .bl-pop-item { display: flex; gap: 14px; margin-bottom: 16px; align-items: flex-start; }
+    .bl-pop-item:last-child { margin-bottom: 0; }
+    .bl-pop-img { width: 64px; height: 52px; border-radius: 6px; overflow: hidden; flex-shrink: 0; }
+    .bl-pop-img img { width: 100%; height: 100%; object-fit: cover; }
+    .bl-pop-title { font-size: 12px; font-weight: 700; line-height: 1.4; margin-bottom: 4px; }
+    .bl-pop-title a { color: var(--tj-text-1); text-decoration: none; }
+    .bl-pop-title a:hover { color: var(--tj-brand-orange); }
+    .bl-pop-date { font-size: 10px; color: var(--tj-text-2); }
+
+    /* Categories */
+    .bl-cat-row {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--tj-color-border-1);
+      font-size: 13px;
+      cursor: pointer;
+      transition: color .2s;
+    }
+    .bl-cat-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .bl-cat-row:hover { color: var(--tj-brand-orange); }
+    .bl-cat-count {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 20px;
+      background: rgba(245,161,40,.08);
+      border: 1px solid rgba(245,161,40,.2);
+      color: var(--tj-brand-orange);
+    }
+
+    /* Tags */
+    .bl-tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+    .bl-tag {
+      padding: 6px 14px;
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+      cursor: pointer;
+      transition: border-color .2s, color .2s;
+    }
+    .bl-tag:hover { border-color: var(--tj-brand-orange); color: var(--tj-brand-orange); }
+
+    /* Newsletter widget */
+    .bl-newsletter-input {
+      width: 100%;
+      background: rgba(255,255,255,.03);
+      border: 1px solid var(--tj-color-border-1);
+      border-radius: 8px;
+      padding: 12px 14px;
+      color: var(--tj-text-1);
+      font-size: 12px;
+      outline: none;
+      margin-bottom: 10px;
+      transition: border-color .2s;
+    }
+    .bl-newsletter-input:focus { border-color: var(--tj-brand-orange); }
+    .bl-newsletter-input::placeholder { color: var(--tj-text-2); opacity:.7; }
+
+    /* PAGINATION */
+    .bl-pagination { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 50px; }
+    .bl-page-btn {
+      width: 40px; height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--tj-color-border-1);
+      background: var(--tj-color-theme-bg);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--tj-text-2);
+      cursor: pointer;
+      transition: all .2s;
+      text-decoration: none;
+    }
+    .bl-page-btn:hover,
+    .bl-page-btn.active {
+      border-color: var(--tj-brand-orange);
+      color: var(--tj-brand-orange);
+      background: rgba(245,161,40,.06);
+    }
+    .bl-page-btn.wide { width: auto; padding: 0 16px; }
+
+    /* CTA strip */
+    .bl-cta-strip {
+      background: linear-gradient(135deg, rgba(245,161,40,.08) 0%, rgba(245,161,40,.02) 100%);
+      border: 1px solid rgba(245,161,40,.25);
+      border-radius: 14px;
+      padding: 44px 40px;
+      text-align: center;
+    }
+    .bl-cta-strip h3 { font-size: clamp(20px,3vw,30px); font-weight: 800; margin-bottom: 10px; }
+    .bl-cta-strip h3 span { color: var(--tj-brand-orange); }
+    .bl-cta-strip p { font-size: 14px; color: var(--tj-text-2); margin-bottom: 26px; }
+    .bl-cta-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+    .section-gap { padding: 80px 0; }
+
+    @media (max-width: 767px) {
+      .bl-featured-img { height: 200px; }
+      .bl-featured-body { padding: 22px; }
+      .bl-cta-strip { padding: 32px 20px; }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "CODEONE-X Blog",
+    "url": "https://codeone-x.com/blog.html",
+    "description": "Insights on IT staff augmentation, software development, dedicated teams, data handling and tech outsourcing trends from Sri Lanka.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CODEONE-X",
+      "logo": "https://codeone-x.com/assets/images/cs/codeone-x_logo.png"
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <div class="body-overlay"></div>
+
+  <!-- Preloader -->
+  <div class="tj-preloader is-loading">
+    <div class="tj-preloader-inner">
+      <div class="tj-preloader-ball-wrap">
+        <div class="tj-preloader-ball-inner-wrap">
+          <div class="tj-preloader-ball-inner"><div class="tj-preloader-ball"></div></div>
+          <div class="tj-preloader-ball-shadow"></div>
+        </div>
+        <div class="tj-preloader-text" id="tj-weave-anim">Loading...</div>
+      </div>
+    </div>
+    <div class="tj-preloader-overlay"></div>
+  </div>
+  <div id="tj-back-to-top"><span id="tj-back-to-top-percentage"></span></div>
+
+  <!-- Offcanvas (Desktop) -->
+  <div class="tj-offcanvas-area d-none d-lg-block">
+    <div class="hamburger_bg"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo">
+            <a class="mobile_logo" href="https://CODEONE-X.com/"><img alt="CODEONE-X" src="https://CODEONE-X.com/wp-content/uploads/2023/05/MicrosoftTeams-image-white-e1684730580326.png" /></a>
+          </div>
+          <div class="hamburger_close"><button class="hamburger_close_btn"><i class="fa-thin fa-times"></i></button></div>
+        </div>
+        <div class="offcanvas-text"><p>World class tech talents through effective offshore remote team building.</p></div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item"><span class="subtitle">Phone</span><a class="contact-link" href="tel:94706400357">+94 70 6400 357</a></div>
+            <div class="contact-item"><span class="subtitle">Email</span><a class="contact-link" href="mailto:hello@codeone-x.com">hello@codeone-x.com</a></div>
+            <div class="contact-item"><span class="subtitle">Location</span><span class="contact-link">No 01, Lake Crescent, Colombo 02, Sri Lanka.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-3"><ul>
+          <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+          <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+          <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hamburger (Mobile) -->
+  <div class="hamburger-area d-lg-none">
+    <div class="hamburger_bg"></div>
+    <div class="hamburger_wrapper">
+      <div class="hamburger_inner">
+        <div class="hamburger_top d-flex align-items-center justify-content-between">
+          <div class="hamburger_logo"><a class="mobile_logo" href="https://CODEONE-X.com/"><img alt="CODEONE-X" src="https://CODEONE-X.com/wp-content/uploads/2023/05/MicrosoftTeams-image-white-e1684730580326.png" /></a></div>
+          <div class="hamburger_close"><button class="hamburger_close_btn"><i class="fa-thin fa-times"></i></button></div>
+        </div>
+        <div class="hamburger_menu"><div class="mobile_menu"></div></div>
+        <div class="hamburger-infos">
+          <h5 class="hamburger-title">Contact Info</h5>
+          <div class="contact-info">
+            <div class="contact-item"><span class="subtitle">Phone</span><a class="contact-link" href="tel:94706400357">+94 70 6400 357</a></div>
+            <div class="contact-item"><span class="subtitle">Email</span><a class="contact-link" href="mailto:hello@codeone-x.com">hello@codeone-x.com</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger-socials">
+        <h5 class="hamburger-title">Follow Us</h5>
+        <div class="social-links style-3"><ul>
+          <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+          <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+          <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+        </ul></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header-area header-2 header-5 header-absolute section-gap-x">
+    <div class="container-fluid"><div class="row"><div class="col-12">
+      <div class="header-wrapper">
+        <div class="site_logo"><a class="logo" href="index.html"><img alt="CODEONE-X" src="assets/images/cs/codeone-x_logo.png" /></a></div>
+        <div class="menu-area d-none d-lg-inline-flex align-items-center">
+          <nav id="mobile-menu" class="mainmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li class="has-dropdown">
+                <a href="service.html">Services</a>
+                <ul class="sub-menu">
+                  <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                  <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                  <li><a href="software-development.html">Software Development</a></li>
+                </ul>
+              </li>
+              <li><a href="portfolio.html">Business Cases</a></li>
+              <li class="current-menu-item"><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header-right-item d-none d-lg-inline-flex">
+          <div class="menu_bar menu_offcanvas d-none d-lg-inline-flex"><span></span><span></span><span></span></div>
+        </div>
+        <div class="menu_bar mobile_menu_bar d-lg-none"><span></span><span></span><span></span></div>
+      </div>
+    </div></div></div>
+  </header>
+
+  <!-- Sticky Header -->
+  <header class="header-area header-2 header-duplicate header-sticky section-gap-x">
+    <div class=""><div class="row"><div class="col-12">
+      <div class="header-wrapper">
+        <div class="site_logo"><a class="logo" href="index.html"><img alt="CODEONE-X" src="assets/images/cs/codeone-x_logo.png" /></a></div>
+        <div class="menu-area d-none d-lg-inline-flex align-items-center">
+          <nav class="mainmenu">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li class="has-dropdown">
+                <a href="service.html">Services</a>
+                <ul class="sub-menu">
+                  <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                  <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                  <li><a href="software-development.html">Software Development</a></li>
+                </ul>
+              </li>
+              <li><a href="portfolio.html">Business Cases</a></li>
+              <li class="current-menu-item"><a href="blog.html">Blog</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header-right-item d-none d-lg-inline-flex">
+          <div class="menu_bar menu_offcanvas d-none d-lg-inline-flex"><span></span><span></span><span></span></div>
+        </div>
+        <div class="menu_bar mobile_menu_bar d-lg-none"><span></span><span></span><span></span></div>
+      </div>
+    </div></div></div>
+  </header>
+
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+      <main class="site-main" id="primary">
+
+        <!-- ══════════════════════════════
+             SECTION 1: HERO BANNER
+        ══════════════════════════════ -->
+        <section class="bl-page-banner section-gap-x">
+          <div style="position:absolute;inset:0;overflow:hidden;z-index:0;">
+            <video autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;opacity:.11;">
+              <source src="assets/video/ai4.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="container" style="position:relative;z-index:1;">
+            <div class="row">
+              <div class="col-lg-7">
+                <div class="bl-breadcrumb wow fadeInUp" data-wow-delay=".2s">
+                  <a href="index.html">Home</a>
+                  <i class="tji-arrow-right" style="font-size:10px;"></i>
+                  <span>Blog</span>
+                </div>
+                <div class="bl-hero-badge wow fadeInUp" data-wow-delay=".3s">
+                  <i class="fa-solid fa-pen-nib"></i>
+                  Insights · Tutorials · Industry News
+                </div>
+                <h1 class="text-anim wow fadeInUp" data-wow-delay=".4s">
+                  Tech Insights from<br><span>Sri Lanka's IT Team.</span>
+                </h1>
+                <p class="hero-sub wow fadeInUp" style="text-align: justify;" data-wow-delay=".5s">
+                  Practical advice on IT staff augmentation, software development, data handling, offshore outsourcing, and building remote tech teams — straight from the CODEONE-X team in Colombo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ══════════════════════════════
+             SECTION 2: POSTS + SIDEBAR
+        ══════════════════════════════ -->
+        <section class="section-gap section-gap-x">
+          <div class="container">
+
+            <!-- Search + Filter -->
+            <div class="row wow fadeInUp" data-wow-delay=".2s">
+              <div class="col-lg-8">
+                <div class="bl-search-bar">
+                  <div class="bl-search-input-wrap">
+                    <i class="tji-search"></i>
+                    <input class="bl-search-input" id="bl-search" placeholder="Search articles…" type="text" />
+                  </div>
+                </div>
+                <div class="bl-filter-wrap">
+                  <button class="bl-filter-btn active" data-filter="all">All Posts</button>
+                  <button class="bl-filter-btn" data-filter="augmentation">Staff Augmentation</button>
+                  <button class="bl-filter-btn" data-filter="software">Software Dev</button>
+                  <button class="bl-filter-btn" data-filter="dedicated">Dedicated Teams</button>
+                  <button class="bl-filter-btn" data-filter="data">Data &amp; Security</button>
+                  <button class="bl-filter-btn" data-filter="industry">Industry Tips</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="row row-gap-4">
+              <!-- LEFT: Posts -->
+              <div class="col-lg-8">
+
+                <!-- FEATURED POST -->
+                <div class="bl-featured wow fadeInUp" data-wow-delay=".2s" data-category="augmentation">
+                  <div class="bl-featured-img">
+                    <img alt="IT Staff Augmentation vs Dedicated Teams — Which is Right for Your Business?" src="assets/images/cs/7.jpg" />
+                    <span class="bl-featured-tag">Featured · Staff Augmentation</span>
+                  </div>
+                  <div class="bl-featured-body">
+                    <div class="bl-post-meta">
+                      <span class="bl-post-date"><i class="fa-regular fa-calendar"></i> June 10, 2025</span>
+                      <span class="bl-post-read"><i class="fa-regular fa-clock"></i> 7 min read</span>
+                      <span class="bl-post-author">
+                        <div class="bl-post-avatar">MR</div>
+                        <span class="bl-post-author-name">Madhushan Raigamage</span>
+                      </span>
+                    </div>
+                    <h2>IT Staff Augmentation vs Dedicated Teams — Which Model is Right for Your Business?</h2>
+                    <p style="text-align: justify;">Choosing between adding individual developers to your team or spinning up a fully managed dedicated pod is one of the most important decisions when scaling your tech capability offshore. We break down both models with real numbers, use cases, and a decision framework you can apply today.</p>
+                    <a class="bl-read-link" href="blog.html">Read Full Article <i class="tji-arrow-right"></i></a>
+                  </div>
+                </div>
+
+                <!-- POST GRID -->
+                <div class="row row-gap-4" id="bl-posts-grid">
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".2s" data-category="software">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="Why PHP is Still a Smart Choice for Business Applications in 2025" src="assets/images/cs/1.jpg" />
+                        <span class="bl-card-tag">Software Dev</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> May 28, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 5 min</span>
+                        </div>
+                        <h3 class="bl-card-title">Why PHP is Still a Smart Choice for Business Applications in 2025</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">Despite the rise of JavaScript-first stacks, PHP continues to power a significant portion of the web. Here's why modern PHP with Laravel remains a pragmatic choice for business applications built in Sri Lanka.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">CX</div>
+                            <span class="bl-card-author-name">CODEONE-X Team</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".3s" data-category="data">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="Data Controller vs Data Processor — What Every Tech Client Needs to Know" src="assets/images/cs/3.jpg" />
+                        <span class="bl-card-tag">Data &amp; Security</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> May 14, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 6 min</span>
+                        </div>
+                        <h3 class="bl-card-title">Data Controller vs Data Processor — What Every Tech Client Needs to Know</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">If you're building a product that handles personal data, you need to understand who controls what. We explain the distinction clearly and what it means when you work with an offshore development partner like CODEONE-X.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">CX</div>
+                            <span class="bl-card-author-name">CODEONE-X Team</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".2s" data-category="augmentation">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="How to Onboard an Offshore Developer in 48 Hours Without Chaos" src="assets/images/cs/7.jpg" />
+                        <span class="bl-card-tag">Staff Augmentation</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> Apr 30, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 4 min</span>
+                        </div>
+                        <h3 class="bl-card-title">How to Onboard an Offshore Developer in 48 Hours Without Chaos</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">Onboarding speed matters — but so does doing it right. This checklist covers everything from Slack access and repo permissions to first-week sprint planning when adding a remote developer from Sri Lanka.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">MR</div>
+                            <span class="bl-card-author-name">Madhushan Raigamage</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".3s" data-category="software">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="Next.js vs React — When to Use Each for Your Web Application" src="assets/images/cs/1.jpg" />
+                        <span class="bl-card-tag">Software Dev</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> Apr 15, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 5 min</span>
+                        </div>
+                        <h3 class="bl-card-title">Next.js vs React — When to Use Each for Your Web Application</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">Both Next.js and React are in our daily stack at CODEONE-X. We break down the practical decision: when a pure React SPA makes sense, when you need Next.js for SSR or SEO, and how to choose for your specific use case.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">CX</div>
+                            <span class="bl-card-author-name">CODEONE-X Team</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".2s" data-category="dedicated">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="5 Signs You Need a Dedicated Dev Team, Not Just Freelancers" src="assets/images/cs/3.jpg" />
+                        <span class="bl-card-tag">Dedicated Teams</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> Apr 02, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 5 min</span>
+                        </div>
+                        <h3 class="bl-card-title">5 Signs You Need a Dedicated Dev Team, Not Just Freelancers</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">Freelancers work for one-off tasks. But if you're building a product that needs continuity, ownership and sprint velocity, a dedicated team changes the outcome. Here are the five signals that tell you it's time to switch.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">CX</div>
+                            <span class="bl-card-author-name">CODEONE-X Team</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".3s" data-category="industry">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="Why Sri Lanka is Emerging as Southeast Asia's Top Tech Outsourcing Hub" src="assets/images/cs/7.jpg" />
+                        <span class="bl-card-tag">Industry Tips</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> Mar 20, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 6 min</span>
+                        </div>
+                        <h3 class="bl-card-title">Why Sri Lanka is Emerging as Asia's Top Tech Outsourcing Hub</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">English proficiency, a strong university pipeline, competitive salaries, and GMT+5:30 timezone overlap with both Europe and the US make Sri Lanka an increasingly attractive destination for offshore tech talent. Here's the data behind the trend.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">MR</div>
+                            <span class="bl-card-author-name">Madhushan Raigamage</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".2s" data-category="data">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="DigitalOcean VPS vs Shared Hosting — What We Use at CODEONE-X and Why" src="assets/images/cs/1.jpg" />
+                        <span class="bl-card-tag">Data &amp; Security</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> Mar 05, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 4 min</span>
+                        </div>
+                        <h3 class="bl-card-title">DigitalOcean VPS vs Shared Hosting — What We Use and Why</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">For almost every client project we deploy, we choose DigitalOcean VPS over shared hosting. We break down why — performance, security, cPanel manageability and cost — and when shared hosting actually makes sense.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">CX</div>
+                            <span class="bl-card-author-name">CODEONE-X Team</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6 bl-post-item wow fadeInUp" data-wow-delay=".3s" data-category="industry">
+                    <div class="bl-card">
+                      <div class="bl-card-img">
+                        <img alt="The Real Cost of Hiring a Developer in the US, UK and Australia vs Sri Lanka" src="assets/images/cs/3.jpg" />
+                        <span class="bl-card-tag">Industry Tips</span>
+                      </div>
+                      <div class="bl-card-body">
+                        <div class="bl-card-meta">
+                          <span class="bl-card-date"><i class="fa-regular fa-calendar"></i> Feb 18, 2025</span>
+                          <span class="bl-card-time"><i class="fa-regular fa-clock"></i> 5 min</span>
+                        </div>
+                        <h3 class="bl-card-title">The Real Cost of Hiring a Developer in the US, UK and Australia vs Sri Lanka</h3>
+                        <p class="bl-card-desc" style="text-align: justify;">Side-by-side salary benchmarks, overhead costs, and total cost of employment across three markets — with a clear picture of what a CODEONE-X engagement actually saves you.</p>
+                        <div class="bl-card-footer">
+                          <div class="bl-card-author">
+                            <div class="bl-card-avatar">CX</div>
+                            <span class="bl-card-author-name">CODEONE-X Team</span>
+                          </div>
+                          <a class="bl-card-read-link" href="blog.html">Read <i class="tji-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div><!-- /#bl-posts-grid -->
+
+                <!-- Pagination -->
+                <div class="bl-pagination">
+                  <a class="bl-page-btn active">1</a>
+                  <a class="bl-page-btn">2</a>
+                  <a class="bl-page-btn">3</a>
+                  <a class="bl-page-btn wide">Next <i class="tji-arrow-right"></i></a>
+                </div>
+
+              </div><!-- /col-lg-8 -->
+
+              <!-- RIGHT: Sidebar -->
+              <div class="col-lg-4 wow fadeInUp" data-wow-delay=".3s">
+
+                <!-- Newsletter -->
+                <div class="bl-sidebar-card">
+                  <div class="bl-sidebar-title">Get <span>Updates</span> in Your Inbox</div>
+                  <p style="font-size:13px;color:var(--tj-text-2);margin-bottom:16px;line-height:1.6;">New articles every two weeks. No spam. Unsubscribe anytime.</p>
+                  <input class="bl-newsletter-input" placeholder="your@email.com" type="email" />
+                  <button class="tj-primary-btn w-100 justify-content-center" type="button">
+                    <span class="btn-text"><span>Subscribe</span></span>
+                    <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                  </button>
+                </div>
+
+                <!-- Popular Posts -->
+                <div class="bl-sidebar-card">
+                  <div class="bl-sidebar-title">Popular <span>Posts</span></div>
+                  <div class="bl-pop-item">
+                    <div class="bl-pop-img"><img alt="IT Staff Augmentation vs Dedicated Teams" src="assets/images/cs/7.jpg" /></div>
+                    <div>
+                      <div class="bl-pop-title"><a href="blog.html">IT Staff Augmentation vs Dedicated Teams — Which is Right?</a></div>
+                      <div class="bl-pop-date">June 10, 2025 · 7 min</div>
+                    </div>
+                  </div>
+                  <div class="bl-pop-item">
+                    <div class="bl-pop-img"><img alt="Data Controller vs Data Processor" src="assets/images/cs/3.jpg" /></div>
+                    <div>
+                      <div class="bl-pop-title"><a href="blog.html">Data Controller vs Data Processor — What You Need to Know</a></div>
+                      <div class="bl-pop-date">May 14, 2025 · 6 min</div>
+                    </div>
+                  </div>
+                  <div class="bl-pop-item">
+                    <div class="bl-pop-img"><img alt="Sri Lanka Tech Outsourcing" src="assets/images/cs/1.jpg" /></div>
+                    <div>
+                      <div class="bl-pop-title"><a href="blog.html">Why Sri Lanka is Emerging as Asia's Top Tech Outsourcing Hub</a></div>
+                      <div class="bl-pop-date">Mar 20, 2025 · 6 min</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Categories -->
+                <div class="bl-sidebar-card">
+                  <div class="bl-sidebar-title">Browse by <span>Category</span></div>
+                  <div class="bl-cat-row" onclick="filterByCategory('augmentation')">
+                    <span>IT Staff Augmentation</span><span class="bl-cat-count">3</span>
+                  </div>
+                  <div class="bl-cat-row" onclick="filterByCategory('software')">
+                    <span>Software Development</span><span class="bl-cat-count">2</span>
+                  </div>
+                  <div class="bl-cat-row" onclick="filterByCategory('dedicated')">
+                    <span>Dedicated Teams</span><span class="bl-cat-count">1</span>
+                  </div>
+                  <div class="bl-cat-row" onclick="filterByCategory('data')">
+                    <span>Data &amp; Security</span><span class="bl-cat-count">2</span>
+                  </div>
+                  <div class="bl-cat-row" onclick="filterByCategory('industry')">
+                    <span>Industry Tips</span><span class="bl-cat-count">2</span>
+                  </div>
+                </div>
+
+                <!-- Tags -->
+                <div class="bl-sidebar-card">
+                  <div class="bl-sidebar-title">Popular <span>Tags</span></div>
+                  <div class="bl-tag-cloud">
+                    <span class="bl-tag">PHP</span>
+                    <span class="bl-tag">React</span>
+                    <span class="bl-tag">Next.js</span>
+                    <span class="bl-tag">Node.js</span>
+                    <span class="bl-tag">MySQL</span>
+                    <span class="bl-tag">DigitalOcean</span>
+                    <span class="bl-tag">cPanel</span>
+                    <span class="bl-tag">GDPR</span>
+                    <span class="bl-tag">Data Controller</span>
+                    <span class="bl-tag">Staff Augmentation</span>
+                    <span class="bl-tag">Offshore Hiring</span>
+                    <span class="bl-tag">Sri Lanka IT</span>
+                    <span class="bl-tag">ISO 27001</span>
+                    <span class="bl-tag">Remote Teams</span>
+                  </div>
+                </div>
+
+                <!-- CTA -->
+                <div class="bl-cta-strip">
+                  <h3>Ready to <span>Scale?</span></h3>
+                  <p>Tell us what you need and get 3 matched developer profiles in 24 hours.</p>
+                  <div class="bl-cta-actions">
+                    <a class="tj-primary-btn" href="contact.html">
+                      <span class="btn-text"><span>Get in Touch</span></span>
+                      <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                    </a>
+                  </div>
+                </div>
+
+              </div><!-- /sidebar -->
+
+            </div><!-- /row -->
+          </div>
+        </section>
+
+      </main>
+
+      <!-- Footer -->
+      <footer class="tj-footer-section footer-2 h5-footer section-gap-x">
+        <div class="footer-top">
+          <div class="container">
+            <div class="row">
+              <div class="col-12">
+                <div class="footer-subscribe h5-footer-subscribe wow fadeInUp" data-wow-delay=".3s">
+                  <h2 class="title text-anim">Subscribe to Our Newsletter.</h2>
+                  <div class="subscribe-form">
+                    <form action="#">
+                      <input name="email" placeholder="Enter email" type="email" />
+                      <button class="tj-primary-btn d-none d-sm-flex" type="submit">
+                        <span class="btn-text"><span>Subscribe Now</span></span>
+                        <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                      </button>
+                      <label for="agree7"><input id="agree7" type="checkbox" />Agree to our <a href="#">Terms &amp; Condition?</a></label>
+                      <button class="tj-primary-btn d-flex d-sm-none" type="submit">
+                        <span class="btn-text"><span>Subscribe Now</span></span>
+                        <span class="btn-icon"><i class="tji-arrow-right-long"></i></span>
+                      </button>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-main-area">
+          <div class="container">
+            <div class="row justify-content-between">
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-1 wow fadeInUp" data-wow-delay=".1s">
+                  <div class="footer-logo"><a href="index.html"><img alt="CodeOne-X" src="assets/images/cs/codeone-x_logo.png" /></a></div>
+                  <div class="footer-text"><p>World class tech talents through effective offshore remote team building.</p></div>
+                  <div class="iso-footer-badge" style="display:flex;align-items:center;gap:8px;padding:6px 14px;background:rgba(255,255,255,.02);border:1px solid rgba(255,255,255,.08);border-radius:6px;margin-top:16px;">
+                    <span style="color:var(--tj-brand-orange);font-size:14px;"><i class="fa-solid fa-shield-check"></i></span>
+                    <span style="color:#fff;font-size:11px;font-weight:500;letter-spacing:.5px;">ISO 27001 SECURE</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-2 widget-nav-menu wow fadeInUp" data-wow-delay=".3s">
+                  <h5 class="title">Services</h5>
+                  <ul>
+                    <li><a href="it-staff-augmentation.html">IT Staff Augmentation</a></li>
+                    <li><a href="dedicated-teams.html">Employer of Record</a></li>
+                    <li><a href="software-development.html">Software Development</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget footer-col-3 widget-nav-menu wow fadeInUp" data-wow-delay=".5s">
+                  <h5 class="title">Resources</h5>
+                  <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Business Cases</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-xl-3 col-md-6">
+                <div class="footer-widget widget-contact wow fadeInUp" data-wow-delay=".7s">
+                  <h5 class="title">Our Office</h5>
+                  <div class="footer-contact-info">
+                    <div class="contact-item"><span>No 01, Lake Crescent, Colombo 02, Sri Lanka.</span></div>
+                    <div class="contact-item">
+                      <a href="tel:94112746010"> +94 11 274 6010</a>
+                      <a href="tel:94703256356"> +94 70 325 6356</a>
+                      <a href="mailto:hello@codeone-x.com"> hello@codeone-x.com</a>
+                    </div>
+                    <div class="contact-item"><span><i class="tji-clock"></i> Mon-Fri 10am-10pm</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tj-copyright-area-2 h5-footer-copyright">
+          <div class="container"><div class="row"><div class="col-12">
+            <div class="copyright-content-area">
+              <div class="copyright-text"><p>© 2025 <a href="index.html">CodeOne-X</a> All right reserved</p></div>
+              <div class="social-links style-3"><ul>
+                <li><a href="https://www.facebook.com/CodeOneXTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="https://www.instagram.com/codeonextech/" target="_blank"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="https://twitter.com/codeonextech" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                <li><a href="https://www.linkedin.com/company/codeonextech" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
+              </ul></div>
+              <div class="copyright-menu"><ul>
+                <li><a href="contact.html">Privacy Policy</a></li>
+                <li><a href="contact.html">Terms &amp; Condition</a></li>
+              </ul></div>
+            </div>
+          </div></div></div>
+        </div>
+        <div class="bg-shape-1"><img alt="" src="assets/images/shape/pattern-2.svg" /></div>
+        <div class="bg-shape-2"><img alt="" src="assets/images/shape/pattern-3.svg" /></div>
+      </footer>
+
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gsap.min.js"></script>
+  <script src="assets/js/ScrollSmoother.js"></script>
+  <script src="assets/js/gsap-scroll-to-plugin.min.js"></script>
+  <script src="assets/js/gsap-scroll-trigger.min.js"></script>
+  <script src="assets/js/gsap-split-text.min.js"></script>
+  <script src="assets/js/jquery.nice-select.min.js"></script>
+  <script src="assets/js/swiper.min.js"></script>
+  <script src="assets/js/odometer.min.js"></script>
+  <script src="assets/js/venobox.min.js"></script>
+  <script src="assets/js/appear.min.js"></script>
+  <script src="assets/js/wow.min.js"></script>
+  <script src="assets/js/meanmenu.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    /* ── Category filter ── */
+    function filterByCategory(cat) {
+      document.querySelectorAll('.bl-filter-btn').forEach(b => {
+        b.classList.toggle('active', b.dataset.filter === cat);
+      });
+      applyFilter(cat);
+    }
+
+    document.querySelectorAll('.bl-filter-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.bl-filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        applyFilter(this.dataset.filter);
+      });
+    });
+
+    function applyFilter(filter) {
+      document.querySelectorAll('.bl-post-item').forEach(el => {
+        el.style.display = (filter === 'all' || el.dataset.category === filter) ? '' : 'none';
+      });
+    }
+
+    /* ── Live search ── */
+    document.getElementById('bl-search').addEventListener('input', function () {
+      const q = this.value.toLowerCase();
+      document.querySelectorAll('.bl-post-item').forEach(el => {
+        const text = el.innerText.toLowerCase();
+        el.style.display = text.includes(q) ? '' : 'none';
+      });
+    });
+  </script>
+</body>
+</html>

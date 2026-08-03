@@ -1,0 +1,356 @@
+@use "../utilities" as *;
+
+/**----------------------------------------
+START: Theme Footer CSS - High-Tech Dark Style
+----------------------------------------*/
+.tj-footer-section {
+	/* කලින් තිබුණු සාමාන්‍ය පසුබිම වෙනුවට අලුත් Slate Black එක */
+	background-color: var(--tj-surface-0); 
+	position: relative;
+	z-index: 1;
+	padding-top: 195px;
+	border-radius: 12px;
+	overflow: hidden;
+	border-top: 1px solid var(--tj-border-1); /* සියුම් Tech Border එකක් */
+	
+	@media #{$xl} {
+		padding-top: 150px;
+	}
+	@media #{$lg} {
+		padding-top: 135px;
+	}
+	@media #{$md} {
+		padding-top: 320px;
+	}
+	@media #{$sm, $xs} {
+		padding-top: 270px;
+		margin-bottom: 0;
+		border-end-start-radius: 0;
+		border-end-end-radius: 0;
+	}
+}
+.footer-main-area {
+	position: relative;
+	padding: 100px 0 90px 0;
+	@media #{$sm, $xs} {
+		padding: 70px 0;
+	}
+}
+.footer-logo {
+	max-width: 150px;
+}
+.award-logo-area {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 18px;
+	margin-top: 35px;
+	.award-logo {
+		width: calc(33.33% - 12px);
+		height: 80px;
+		display: grid;
+		place-items: center;
+		/* Cards සඳහා Premium Cyber Navy පසුබිම */
+		background-color: var(--tj-surface-1); 
+		border: 1px solid var(--tj-border-1);
+		border-radius: 10px;
+		padding: 10px;
+		transition: all 0.3s;
+		img {
+			max-height: 100%;
+			object-fit: contain;
+			filter: grayscale(1) opacity(0.6); /* High-tech පෙනුම සඳහා ලෝගෝස් සරල කිරීම */
+			transition: all 0.3s;
+		}
+		&:hover {
+			border-color: var(--tj-brand-orange);
+			box-shadow: 0 0 15px rgba(255, 107, 0, 0.15);
+			img {
+				filter: grayscale(0) opacity(1);
+			}
+		}
+	}
+}
+.footer-widget {
+	.footer-title {
+		font-size: 20px;
+		font-weight: 600;
+		/* Bright White Heading */
+		color: var(--tj-text-1); 
+		margin-bottom: 35px;
+		text-transform: capitalize;
+		@media #{$sm, $xs} {
+			margin-bottom: 25px;
+		}
+	}
+	p {
+		/* Clean Muted Text */
+		color: var(--tj-text-2); 
+		margin-bottom: 0;
+	}
+	&.widget_nav_menu {
+		ul {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 15px 10px;
+			li {
+				a {
+					color: var(--tj-text-2);
+					text-transform: capitalize;
+					font-weight: 500;
+					position: relative;
+					padding-left: 0;
+					transition: all 0.3s;
+					&:hover {
+						/* Hover කරද්දී Electric Orange වෙනවා */
+						color: var(--tj-brand-orange); 
+						padding-left: 5px;
+					}
+				}
+			}
+		}
+	}
+	&.footer-contact-widget {
+		.contact-info-list {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			display: flex;
+			flex-direction: column;
+			gap: 20px;
+			li {
+				display: flex;
+				align-items: center;
+				gap: 15px;
+				.icon {
+					width: 45px;
+					height: 45px;
+					display: grid;
+					place-items: center;
+					background-color: var(--tj-surface-1);
+					border: 1px solid var(--tj-border-1);
+					/* Icons වලට Electric Orange පාට */
+					color: var(--tj-brand-orange); 
+					border-radius: 50%;
+					font-size: 16px;
+					transition: all 0.3s;
+				}
+				.contact-info {
+					span {
+						display: block;
+						font-size: 14px;
+						color: var(--tj-text-3);
+						margin-bottom: 2px;
+					}
+					a {
+						font-size: 16px;
+						font-weight: 500;
+						color: var(--tj-text-1);
+						&:hover {
+							color: var(--tj-brand-orange);
+						}
+					}
+				}
+				&:hover {
+					.icon {
+						background-color: var(--tj-brand-orange);
+						color: var(--tj-surface-0);
+						box-shadow: 0 0 15px rgba(255, 107, 0, 0.3);
+					}
+				}
+			}
+		}
+	}
+	&.newsletter-widget {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+		p {
+			margin-bottom: 25px;
+		}
+		@media #{$md} {
+			margin-top: 30px;
+			flex-basis: 50%;
+		}
+	}
+}
+.tj-newsletter-form {
+	width: 100%;
+	position: relative;
+	margin-bottom: 20px;
+	.form-input {
+		width: 100%;
+		height: 55px;
+		padding: 10px 60px 10px 20px;
+		background-color: var(--tj-surface-1);
+		border: 1px solid var(--tj-border-1);
+		border-radius: 10px;
+		color: var(--tj-text-1);
+		outline: none;
+		transition: all 0.3s;
+		&::placeholder {
+			color: var(--tj-text-3);
+		}
+		&:focus {
+			border-color: var(--tj-brand-orange);
+			box-shadow: 0 0 15px rgba(255, 107, 0, 0.1);
+		}
+	}
+	.submit-btn {
+		position: absolute;
+		top: 5px;
+		right: 5px;
+		width: 45px;
+		height: 45px;
+		display: grid;
+		place-items: center;
+		background-color: var(--tj-brand-orange);
+		color: var(--tj-surface-0);
+		border: none;
+		border-radius: 8px;
+		font-size: 16px;
+		transition: all 0.3s;
+		&:hover {
+			background-color: var(--tj-brand-orange-hover);
+			box-shadow: 0 0 15px rgba(255, 107, 0, 0.3);
+		}
+	}
+}
+.form-check {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 0;
+	margin: 0;
+	input[type="checkbox"] {
+		appearance: none;
+		width: 18px;
+		height: 18px;
+		background-color: var(--tj-surface-1);
+		border: 1px solid var(--tj-border-1);
+		border-radius: 4px;
+		cursor: pointer;
+		position: relative;
+		margin-top: 3px;
+		flex-shrink: 0;
+		transition: all 0.3s;
+		&::before {
+			content: "\f00c";
+			font-family: "Font Awesome 6 Pro";
+			font-weight: 900;
+			font-size: 11px;
+			color: var(--tj-surface-0);
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			transform: translate(-50%, -50%) scale(0);
+			transition: all 0.2s ease-in-out;
+		}
+		&:checked {
+			background-color: var(--tj-brand-orange);
+			border-color: var(--tj-brand-orange);
+			&::before {
+				transform: translate(-50%, -50%) scale(1);
+			}
+		}
+	}
+	label {
+		font-size: 14px;
+		color: var(--tj-text-2);
+		line-height: 1.4;
+		cursor: pointer;
+		user-select: none;
+		a {
+			color: var(--tj-text-1);
+			text-decoration: underline;
+			&:hover {
+				color: var(--tj-brand-orange);
+			}
+		}
+	}
+}
+
+/* Footer Bottom Area (Copyright Section) */
+.footer-bottom-area {
+	position: relative;
+	padding: 25px 0;
+	border-top: 1px solid var(--tj-border-1); /* Clean separator line */
+	.footer-bottom-content {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 20px;
+		@media #{$sm, $xs} {
+			flex-direction: column;
+			text-center: center;
+		}
+	}
+	.copyright-text {
+		p {
+			font-size: 14px;
+			color: var(--tj-text-2);
+			margin: 0;
+			a {
+				color: var(--tj-text-1);
+				font-weight: 500;
+				&:hover {
+					color: var(--tj-brand-orange);
+				}
+			}
+		}
+	}
+	.footer-share {
+		ul {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			display: flex;
+			align-items: center;
+			gap: 10px;
+			li {
+				a {
+					width: 35px;
+					height: 35px;
+					display: grid;
+					place-items: center;
+					background-color: var(--tj-surface-1);
+					border: 1px solid var(--tj-border-1);
+					color: var(--tj-text-2);
+					border-radius: 50%;
+					font-size: 14px;
+					transition: all 0.3s;
+					&:hover {
+						background-color: var(--tj-brand-orange);
+						color: var(--tj-surface-0);
+						border-color: var(--tj-brand-orange);
+						box-shadow: 0 0 10px rgba(255, 107, 0, 0.2);
+					}
+				}
+			}
+		}
+	}
+	.copyright-menu {
+		ul {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			display: flex;
+			align-items: center;
+			gap: 25px;
+			@media #{$xs} {
+				gap: 15px;
+			}
+			li {
+				a {
+					font-size: 14px;
+					color: var(--tj-text-2);
+					&:hover {
+						color: var(--tj-brand-orange);
+					}
+				}
+			}
+		}
+	}
+}
